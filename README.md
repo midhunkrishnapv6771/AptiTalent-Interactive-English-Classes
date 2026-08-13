@@ -2,7 +2,7 @@
 
 [![Brand: AptiTalent](https://img.shields.io/badge/Brand-AptiTalent-0D254C?style=flat-square&logoColor=C5A059)](https://github.com/midhunkrishnapv6771/AptiTalent-Interactive-English-Classes)
 [![WCAG: 100% Accessible](https://img.shields.io/badge/WCAG-100%25--Accessible-success?style=flat-square)](#accessibility--wcag-compliance)
-[![Architecture: Decoupled MVC](https://img.shields.io/badge/Architecture-Decoupled--MVC-gold?style=flat-square)](#architecture--design-decisions)
+[![Architecture: Decoupled MVC](https://img.shields.io/badge/Architecture-Decoupled--MVC-gold?style=flat-square)](#architecture--technical-design-decisions)
 
 An interactive, accessible, brand-aligned **Digital Speaking Lab Web Suite** designed for AptiTalent tutors and young learners (ages 8–12). Features real-time classroom timers, anti-spam academic XP motivation, interactive clue checklists, rapid-fire flashcards, and zero-CORS offline USB support.
 
@@ -24,9 +24,9 @@ An interactive, accessible, brand-aligned **Digital Speaking Lab Web Suite** des
 
 ---
 
-## 🛠️ Architecture & Design Decisions (Mentor Presentation Guide)
+## 🛠️ Architecture & Technical Design Decisions
 
-When presenting this project to your mentor, here is how the architectural decisions are structured:
+Here is a technical overview of how the architectural decisions are structured:
 
 ### 1. Decoupled Model-View-Controller (MVC) Pattern
 * **Model (Data Layer):** Pure JSON files stored in `data/class1.json` through `data/class8.json`. Contains 100% pure curriculum content with zero UI styling pollution.
@@ -95,5 +95,5 @@ python -m http.server 8000
 │   ├── class8.html         # Interactive Web Application (Class 8)
 │   └── doc1.txt            # Original Curriculum Source Text
 ├── .gitignore              # Standard Git Ignore File
-└── README.md               # Project Architecture & Mentor Guide
+└── README.md               # Project Architecture & Technical Guide
 ```
