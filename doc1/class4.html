@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AptiTalent · Class 4 — Colour Detectives &amp; Shape Masters</title>
+    <!-- Google Fonts for Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AptiTalent Shared Design System -->
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+
+<body>
+    <!-- Background Accents -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Top Navigation -->
+    <nav class="topnav" aria-label="Main Navigation">
+        <div class="topnav-inner">
+            <a href="#" class="brand-mark">
+                <div class="brand-logo">A</div>
+                <div class="brand-name">Apti<span>Talent</span></div>
+            </a>
+            <div class="topnav-right">
+                <div class="xp-pill" id="xpPill" title="Speaking XP Score">
+                    <span class="xp-star">⭐</span>
+                    <span class="xp-val" id="xpVal">0</span> XP
+                </div>
+                <div class="section-dots" role="navigation" aria-label="Section Navigation">
+                    <a href="#vocab" class="dot-link active" data-sec="vocab" title="Vocabulary" aria-label="Vocabulary">📚</a>
+                    <a href="#sec1" class="dot-link" data-sec="sec1" title="Section 1" aria-label="Section 1">1</a>
+                    <a href="#sec2" class="dot-link" data-sec="sec2" title="Section 2" aria-label="Section 2">2</a>
+                    <a href="#sec3" class="dot-link" data-sec="sec3" title="Section 3" aria-label="Section 3">3</a>
+                    <a href="#sec4" class="dot-link" data-sec="sec4" title="Section 4" aria-label="Section 4">4</a>
+                    <a href="#sec5" class="dot-link" data-sec="sec5" title="Section 5" aria-label="Section 5">5</a>
+                    <a href="#sec6" class="dot-link" data-sec="sec6" title="Section 6" aria-label="Section 6">6</a>
+                    <a href="#home" class="dot-link" data-sec="home" title="Home Challenge" aria-label="Home Challenge">🏠</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="hero-card">
+            <div class="hero-glow"></div>
+            <div class="eyebrow"><span class="pulse-dot"></span> Class 4 · Speaking Lab</div>
+            <h1 class="hero-title">🎨 CLASS 4 – COLOUR DETECTIVES &amp; SHAPE MASTERS</h1>
+            <p class="hero-subtitle">Theme: <strong>Describe • Imagine • Create</strong></p>
+            <div class="goals-grid">
+                <div class="goal-chip"><span class="check">✓</span> Identify common colours and shapes</div>
+                <div class="goal-chip"><span class="check">✓</span> Describe an object using complete sentences</div>
+                <div class="goal-chip"><span class="check">✓</span> Use It is... and It has... naturally</div>
+                <div class="goal-chip"><span class="check">✓</span> Ask follow-up questions</div>
+                <div class="goal-chip"><span class="check">✓</span> Listen carefully and recreate a picture from spoken instructions</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Containers -->
+    <div class="app-container">
+        <main class="main-content">
+
+            <!-- VOCABULARY & GRAMMAR LAB -->
+            <section class="card" id="vocab" aria-labelledby="title-vocab">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">📚</div>
+                        <div>
+                            <h2 class="card-title" id="title-vocab">Target Vocabulary &amp; Grammar</h2>
+                            <div class="card-desc">Review colours, shapes, and position words before starting speaking activities.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subhead">Colours</div>
+                <div class="chip-grid" id="vocabColours"></div>
+
+                <div class="subhead">Shapes</div>
+                <div class="chip-grid" id="vocabShapes"></div>
+
+                <div class="subhead">Describing Words</div>
+                <div class="chip-grid" id="vocabDescribing"></div>
+
+                <div class="subhead">Position Words</div>
+                <div class="chip-grid" id="vocabPosition"></div>
+
+                <div class="subhead">Target Grammar Frames</div>
+                <div class="chip-grid">
+                    <span class="chip-btn done">It is...</span>
+                    <span class="chip-btn done">It has...</span>
+                    <span class="chip-btn done">It looks...</span>
+                    <span class="chip-btn done">It can...</span>
+                </div>
+            </section>
+
+            <!-- SECTION 1 -->
+            <section class="card" id="sec1" aria-labelledby="title-sec1">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec1">🕵️ SECTION 1 – DESCRIBE IT, DON'T NAME IT</h2>
+                            <div class="card-desc">Students learn to describe instead of simply naming.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <p class="body-text">Secretly choose one object near you. Describe it using the formula without saying its name!</p>
+
+                <!-- Classroom Timer Module (20 Seconds) -->
+                <div class="timer-wrap">
+                    <div class="timer-circle-box">
+                        <svg class="timer-svg" width="90" height="90" viewBox="0 0 70 70" aria-hidden="true">
+                            <circle cx="35" cy="35" r="30" stroke="#E2E8F0" stroke-width="6" fill="none" />
+                            <circle id="ringFg" cx="35" cy="35" r="30" stroke="#C5A059" stroke-width="6" fill="none"
+                                stroke-dasharray="188.5" stroke-dashoffset="0" stroke-linecap="round" />
+                        </svg>
+                        <div class="timer-num" id="timerNum">20</div>
+                    </div>
+                    <div class="timer-info">
+                        <div class="timer-round-label">20-Second Description Challenge</div>
+                        <p class="body-text" style="font-size: 0.86rem; margin-bottom: 0;">Give at least 5 clues before anyone guesses!</p>
+                    </div>
+                    <button class="btn-primary" id="timerBtn" type="button">▶ Start 20s Timer</button>
+                    
+                    <div class="timer-alert-banner" id="alertBanner" role="alert">
+                        ⏰ TIME'S UP! Classmates, make your final guess!
+                    </div>
+                </div>
+
+                <div class="subhead">Speaking Formula Checklist</div>
+                <div class="chip-grid" id="formulaSec1"></div>
+
+                <div class="subhead">Sample Clue Examples</div>
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="sec1ExPanel">
+                    ✨ View Clock &amp; Keyboard Clue Examples <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="sec1ExPanel">
+                    <div class="dialogue">
+                        <div class="bubble a"><span class="who">Example 1 (Clock)</span>"It is blue. It is round. It has numbers. It has two hands. It is on my wall."</div>
+                        <div class="bubble b"><span class="who">Example 2 (Keyboard)</span>"It is black. It has many buttons. It is on my desk. I use it every day."</div>
+                    </div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">🚫</span>
+                    <div>Challenge: <strong>Minimum five clues before anyone guesses. No clue may contain the object's name!</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 2 -->
+            <section class="card" id="sec2" aria-labelledby="title-sec2">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec2">🎨 SECTION 2 – PARTNER ARTIST</h2>
+                            <div class="card-desc">Give clear instructions using colours, shapes, and position words.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 15 Minutes</div>
+                </div>
+
+                <p class="body-text">Student A explains a secret picture. Student B draws only by listening. After 5 minutes, compare drawings!</p>
+                
+                <div class="subhead">Useful Sentence Starters</div>
+                <div class="chip-grid" id="startersSec2"></div>
+
+                <div class="subhead">Sample Conversation</div>
+                <div class="dialogue">
+                    <div class="bubble a"><span class="who">Student A</span>"Draw a big blue circle. Inside the circle draw a small yellow star. Above the circle draw a red triangle. Next to the triangle draw two green leaves."</div>
+                    <div class="bubble b"><span class="who">Student B (Asking)</span>"How big? Where exactly? Should the star touch the circle?"</div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">🚫🖐️</span>
+                    <div>Challenge: <strong>The artist cannot use hand gestures. Speak ONLY in English!</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 3 -->
+            <section class="card" id="sec3" aria-labelledby="title-sec3">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec3">👽 SECTION 3 – ALIEN CREATOR</h2>
+                            <div class="card-desc">Use "It has..." to describe unusual creatures!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 15 Minutes</div>
+                </div>
+
+                <p class="body-text">Invent a funny alien, draw it in 3 minutes, then present it to the class!</p>
+
+                <div class="subhead">Sample Alien Presentation</div>
+                <div style="background: var(--gold-light); border-left: 4px solid var(--gold-primary); padding: 14px 18px; border-radius: var(--radius-sm); font-style: italic; color: var(--navy-dark); font-size: 0.95rem; margin-bottom: 14px;">
+                    "My alien is called Zogo. It is purple. It has three eyes. It has six legs. It has two tails. It eats pizza. It lives on Mars. It is very friendly."
+                </div>
+
+                <div class="subhead">Audience Questions</div>
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="sec3AlienPanel">
+                    👽 View Audience Questions <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="sec3AlienPanel">
+                    <p class="body-text">• Why does it have six legs?</p>
+                    <p class="body-text">• Can it swim?</p>
+                    <p class="body-text">• Does it have friends?</p>
+                    <p class="body-text">• Is it dangerous?</p>
+                    <p class="body-text">• What games does it play?</p>
+                </div>
+            </section>
+
+            <!-- SECTION 4 -->
+            <section class="card" id="sec4" aria-labelledby="title-sec4">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec4">🖼️ SECTION 4 – MYSTERY DRAWING</h2>
+                            <div class="card-desc">Practise asking questions to discover a hidden picture!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <div class="subhead">Example Guessing Questions</div>
+                <div class="chip-grid" id="questionsSec4"></div>
+
+                <div class="subhead">Sample Dialogue</div>
+                <div class="dialogue">
+                    <div class="bubble a"><span class="who">Student</span>"It has four wheels."</div>
+                    <div class="bubble b"><span class="who">Classmate Questions</span>"Is it blue? Can people sit inside it? Does it have doors?"</div>
+                    <div class="bubble a"><span class="who">Answer</span>"Car!"</div>
+                </div>
+            </section>
+
+            <!-- SECTION 5 -->
+            <section class="card" id="sec5" aria-labelledby="title-sec5">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">5</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec5">🚀 SECTION 5 – DESIGN CHALLENGE</h2>
+                            <div class="card-desc">Become a designer and present a creative invention!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <div class="subhead">Presentation Guide Checklist</div>
+                <div class="chip-grid" id="guideSec5"></div>
+
+                <div class="subhead">Sample Presentation</div>
+                <div style="background: var(--gold-light); border-left: 4px solid var(--gold-primary); padding: 14px 18px; border-radius: var(--radius-sm); font-style: italic; color: var(--navy-dark); font-size: 0.95rem;">
+                    "This is my dream school bag. It is blue and black. It has ten pockets. It has solar panels. It has a laptop charger. It is useful because students can carry everything."
+                </div>
+            </section>
+
+            <!-- SECTION 6 -->
+            <section class="card" id="sec6" aria-labelledby="title-sec6">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">6</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec6">⚡ SECTION 6 – COLOUR HUNT RELAY</h2>
+                            <div class="card-desc">Bring the item and describe it before earning points!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 5 Minutes</div>
+                </div>
+
+                <div class="subhead">Hunt Missions</div>
+                <div class="clue-grid" id="missionsSec6"></div>
+                <div class="found-counter" id="foundCounter6">0 of 6 completed</div>
+            </section>
+
+            <!-- HOME CHALLENGE -->
+            <section class="card" id="home" aria-labelledby="title-home" style="border-top: 4px solid var(--gold-bright);">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num" style="background: var(--gold-bright); color: var(--navy-dark);">🏠</div>
+                        <div>
+                            <h2 class="card-title" id="title-home">🎬 Home Challenge: My Favourite Object Poster</h2>
+                            <div class="card-desc">Prepare a 90-second presentation showing one object at home!</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+                    <div style="background: var(--ivory-bg); border: 1px solid var(--gold-border); padding: 16px; border-radius: var(--radius-md);">
+                        <strong style="color: var(--navy-dark); display: block; margin-bottom: 6px;">Questions to Answer:</strong>
+                        <p class="body-text" style="font-size: 0.88rem;">• What is it?</p>
+                        <p class="body-text" style="font-size: 0.88rem;">• What colour &amp; shape is it?</p>
+                        <p class="body-text" style="font-size: 0.88rem;">• What does it have?</p>
+                        <p class="body-text" style="font-size: 0.88rem;">• Why do you like it?</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            Apti<span class="gold">Talent</span> · Class 4 — Colour Detectives &amp; Shape Masters · Keep every student talking 🌍
+        </footer>
+    </div>
+
+    <!-- Sticky Bottom Progress Bar -->
+    <div class="lesson-progress-wrap" role="progressbar" aria-label="Lesson Progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="lesson-progress">
+            <div>Lesson progress</div>
+            <div class="track">
+                <div class="fill" id="progressFill"></div>
+            </div>
+            <div id="progressPct">0%</div>
+        </div>
+    </div>
+
+    <!-- Pure Class 4 Data Embed -->
+    <script>
+        window.classData = {
+          "className": "CLASS 4 – COLOUR DETECTIVES & SHAPE MASTERS",
+          "learningObjectives": [
+            "Identify common colours and shapes",
+            "Describe an object using complete sentences",
+            "Use It is... and It has... naturally",
+            "Ask follow-up questions",
+            "Listen carefully and recreate a picture from spoken instructions"
+          ],
+          "targetVocabulary": {
+            "colours": ["Red", "Blue", "Green", "Yellow", "Orange", "Purple", "Pink", "Black", "White", "Brown", "Grey", "Gold", "Silver"],
+            "shapes": ["Circle", "Square", "Rectangle", "Triangle", "Oval", "Star", "Heart", "Diamond", "Cylinder", "Cube", "Sphere", "Cone"],
+            "describingWords": ["Bright", "Dark", "Colourful", "Tiny", "Huge", "Long", "Short", "Curved", "Straight", "Thick", "Thin", "Smooth", "Rough", "Beautiful", "Strange", "Useful"],
+            "positionWords": ["Above", "Below", "Next to", "Between", "Inside", "Outside", "Near", "Far", "On", "Under"]
+          },
+          "sections": [
+            {
+              "sectionNumber": 1,
+              "timerSeconds": 20,
+              "speakingFormula": ["It is...", "It has...", "It is used for...", "It looks...", "You can find it..."]
+            },
+            {
+              "sectionNumber": 2,
+              "sentenceStarters": ["Draw...", "Add...", "Put...", "Make...", "Colour...", "Next to...", "Above...", "Below...", "Inside..."]
+            },
+            {
+              "sectionNumber": 4,
+              "exampleQuestions": ["Is it round?", "Is it square?", "Does it have wheels?", "Is it red?", "Can we eat it?", "Can it move?", "Does it have windows?", "Is it bigger than a book?"]
+            },
+            {
+              "sectionNumber": 5,
+              "presentationGuide": ["It is...", "It has...", "It is made of...", "It is useful because...", "My favourite part is..."]
+            },
+            {
+              "sectionNumber": 6,
+              "missions": ["Find something with three colours.", "Find something shaped like a circle.", "Find something that is mostly black.", "Find something that has more than one shape.", "Find something with a pattern.", "Find something made of wood."]
+            }
+          ]
+        };
+    </script>
+    <!-- AptiTalent Shared Engine JS -->
+    <script src="../assets/engine.js"></script>
+</body>
+
+</html>

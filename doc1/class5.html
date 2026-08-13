@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AptiTalent · Class 5 — The Number Mission</title>
+    <!-- Google Fonts for Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AptiTalent Shared Design System -->
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+
+<body>
+    <!-- Background Accents -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Top Navigation -->
+    <nav class="topnav" aria-label="Main Navigation">
+        <div class="topnav-inner">
+            <a href="#" class="brand-mark">
+                <div class="brand-logo">A</div>
+                <div class="brand-name">Apti<span>Talent</span></div>
+            </a>
+            <div class="topnav-right">
+                <div class="xp-pill" id="xpPill" title="Speaking XP Score">
+                    <span class="xp-star">⭐</span>
+                    <span class="xp-val" id="xpVal">0</span> XP
+                </div>
+                <div class="section-dots" role="navigation" aria-label="Section Navigation">
+                    <a href="#vocab" class="dot-link active" data-sec="vocab" title="Vocabulary" aria-label="Vocabulary">📚</a>
+                    <a href="#sec1" class="dot-link" data-sec="sec1" title="Section 1" aria-label="Section 1">1</a>
+                    <a href="#sec2" class="dot-link" data-sec="sec2" title="Section 2" aria-label="Section 2">2</a>
+                    <a href="#sec3" class="dot-link" data-sec="sec3" title="Section 3" aria-label="Section 3">3</a>
+                    <a href="#sec4" class="dot-link" data-sec="sec4" title="Section 4" aria-label="Section 4">4</a>
+                    <a href="#sec5" class="dot-link" data-sec="sec5" title="Section 5" aria-label="Section 5">5</a>
+                    <a href="#sec6" class="dot-link" data-sec="sec6" title="Section 6" aria-label="Section 6">6</a>
+                    <a href="#home" class="dot-link" data-sec="home" title="Home Challenge" aria-label="Home Challenge">🏠</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="hero-card">
+            <div class="hero-glow"></div>
+            <div class="eyebrow"><span class="pulse-dot"></span> Class 5 · Speaking Lab</div>
+            <h1 class="hero-title">🔢 CLASS 5 – THE NUMBER MISSION</h1>
+            <p class="hero-subtitle">Theme: <strong>Numbers Around Us</strong></p>
+            <div class="goals-grid">
+                <div class="goal-chip"><span class="check">✓</span> Ask and answer questions about age</div>
+                <div class="goal-chip"><span class="check">✓</span> Talk about birthdays and important numbers</div>
+                <div class="goal-chip"><span class="check">✓</span> Describe numbers in daily life</div>
+                <div class="goal-chip"><span class="check">✓</span> Compare ages and quantities</div>
+                <div class="goal-chip"><span class="check">✓</span> Speak confidently using numbers in conversations</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Containers -->
+    <div class="app-container">
+        <main class="main-content">
+
+            <!-- VOCABULARY & GRAMMAR LAB -->
+            <section class="card" id="vocab" aria-labelledby="title-vocab">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">📚</div>
+                        <div>
+                            <h2 class="card-title" id="title-vocab">Target Vocabulary &amp; Grammar</h2>
+                            <div class="card-desc">Review numbers, age, time, and comparison words.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subhead">Numbers Practice</div>
+                <div class="chip-grid" id="vocabNumbers"></div>
+
+                <div class="subhead">Age &amp; Time Words</div>
+                <div class="chip-grid" id="vocabAge"></div>
+
+                <div class="subhead">Number Words</div>
+                <div class="chip-grid" id="vocabNumberWords"></div>
+
+                <div class="subhead">Target Grammar Frames</div>
+                <div class="chip-grid">
+                    <span class="chip-btn done">How old are you?</span>
+                    <span class="chip-btn done">I am ___ years old.</span>
+                    <span class="chip-btn done">He is...</span>
+                    <span class="chip-btn done">She is...</span>
+                    <span class="chip-btn done">We are...</span>
+                    <span class="chip-btn done">When is your birthday?</span>
+                    <span class="chip-btn done">My birthday is in...</span>
+                    <span class="chip-btn done">I am older than...</span>
+                    <span class="chip-btn done">She is younger than...</span>
+                </div>
+            </section>
+
+            <!-- SECTION 1 -->
+            <section class="card" id="sec1" aria-labelledby="title-sec1">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec1">🎲 SECTION 1 – HUMAN BINGO</h2>
+                            <div class="card-desc">Ask questions to classmates and complete your bingo grid!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <p class="body-text">Walk around the virtual classroom and find classmates who match each clue. Ask at least 2 follow-up questions!</p>
+
+                <!-- Classroom Timer Module -->
+                <div class="timer-wrap">
+                    <div class="timer-circle-box">
+                        <svg class="timer-svg" width="90" height="90" viewBox="0 0 70 70" aria-hidden="true">
+                            <circle cx="35" cy="35" r="30" stroke="#E2E8F0" stroke-width="6" fill="none" />
+                            <circle id="ringFg" cx="35" cy="35" r="30" stroke="#C5A059" stroke-width="6" fill="none"
+                                stroke-dasharray="188.5" stroke-dashoffset="0" stroke-linecap="round" />
+                        </svg>
+                        <div class="timer-num" id="timerNum">20</div>
+                    </div>
+                    <div class="timer-info">
+                        <div class="timer-round-label">20-Second Partner Rotation</div>
+                        <p class="body-text" style="font-size: 0.86rem; margin-bottom: 0;">Speak to at least six classmates!</p>
+                    </div>
+                    <button class="btn-primary" id="timerBtn" type="button">▶ Start 20s Timer</button>
+                    
+                    <div class="timer-alert-banner" id="alertBanner" role="alert">
+                        ⏰ TIME'S UP! Rotate partners for the next bingo clue!
+                    </div>
+                </div>
+
+                <div class="subhead">Bingo Checklist</div>
+                <div class="clue-grid" id="bingoGridSec1"></div>
+                <div class="found-counter" id="foundCounter1">0 of 9 completed</div>
+
+                <div class="subhead">Sample Conversation</div>
+                <div class="dialogue">
+                    <div class="bubble a"><span class="who">Student A</span>How old are you?</div>
+                    <div class="bubble b"><span class="who">Student B</span>I am eleven years old.</div>
+                    <div class="bubble a"><span class="who">Student A</span>When is your birthday?</div>
+                    <div class="bubble b"><span class="who">Student B</span>In December.</div>
+                    <div class="bubble a"><span class="who">Student A</span>Do you like birthdays?</div>
+                    <div class="bubble b"><span class="who">Student B</span>Yes! Because I get gifts.</div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">👥</span>
+                    <div>Challenge: <strong>Speak to at least six classmates!</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 2 -->
+            <section class="card" id="sec2" aria-labelledby="title-sec2">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec2">📖 SECTION 2 – GUESS MY NUMBER STORY</h2>
+                            <div class="card-desc">Use clues to describe numbers between 1 and 100!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 12 Minutes</div>
+                </div>
+
+                <p class="body-text">Secretly choose a number. Give clues without saying the number directly!</p>
+
+                <div class="subhead">Sample Number Clue Stories</div>
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="sec2ExPanel">
+                    ✨ View Clue Examples for 36 &amp; 53 <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="sec2ExPanel">
+                    <div class="dialogue">
+                        <div class="bubble a"><span class="who">Example 1 (Answer: 36)</span>"It is more than 30. It is less than 40. It is an even number. It has two digits. It is my favourite number."</div>
+                        <div class="bubble b"><span class="who">Example 2 (Answer: 53)</span>"It is bigger than 50. It is smaller than 60. It is an odd number. It comes after 52."</div>
+                    </div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">🏆</span>
+                    <div>Challenge: <strong>Give five clues before anyone guesses!</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 3 -->
+            <section class="card" id="sec3" aria-labelledby="title-sec3">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec3">🕵️ SECTION 3 – NUMBER DETECTIVE</h2>
+                            <div class="card-desc">Present three important numbers from your life and explain why they matter!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 15 Minutes</div>
+                </div>
+
+                <p class="body-text">Choose three numbers (Age, House number, Birth date, Jersey number, Books read, etc.) and present them!</p>
+
+                <div class="subhead">Sample Presentation</div>
+                <div style="background: var(--gold-light); border-left: 4px solid var(--gold-primary); padding: 14px 18px; border-radius: var(--radius-sm); font-style: italic; color: var(--navy-dark); font-size: 0.95rem; margin-bottom: 14px;">
+                    "My favourite number is eight. I was born on the eighth. I think it is lucky. I also wear jersey number eight."
+                </div>
+
+                <div class="subhead">Audience Questions</div>
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="sec3AudiencePanel">
+                    💬 View Audience Questions <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="sec3AudiencePanel">
+                    <p class="body-text">• Why is that number important?</p>
+                    <p class="body-text">• Would you change it?</p>
+                    <p class="body-text">• Do your parents like that number?</p>
+                    <p class="body-text">• What happened on that day?</p>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">⭐</span>
+                    <div>Challenge: <strong>Explain why every single number matters!</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 4 -->
+            <section class="card" id="sec4" aria-labelledby="title-sec4">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec4">🎂 SECTION 4 – AGE GUESSING GAME</h2>
+                            <div class="card-desc">Ask comparison questions to guess a secret person's age!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <div class="subhead">Allowed Comparison Questions</div>
+                <div class="chip-grid" id="questionsSec4"></div>
+
+                <div class="subhead">Sample Dialogue</div>
+                <div class="dialogue">
+                    <div class="bubble a"><span class="who">Student</span>"I am thinking about someone."</div>
+                    <div class="bubble b"><span class="who">Classmate</span>"Is this person older than 30?" → "Yes."</div>
+                    <div class="bubble b"><span class="who">Classmate</span>"Older than 50?" → "No."</div>
+                    <div class="bubble b"><span class="who">Classmate</span>"Is this person an actor?" → "Yes!"</div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">🚫</span>
+                    <div>Challenge: <strong>Ask comparison questions, NOT random guesses!</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 5 -->
+            <section class="card" id="sec5" aria-labelledby="title-sec5">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">5</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec5">🏷️ SECTION 5 – THE PRICE IS RIGHT</h2>
+                            <div class="card-desc">Estimate item prices and justify your reasoning in rupees!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 8 Minutes</div>
+                </div>
+
+                <div class="subhead">Speaking Frame Checklist</div>
+                <div class="chip-grid" id="frameSec5"></div>
+
+                <div class="subhead">Audience Price Questions</div>
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="sec5PricePanel">
+                    💰 View Audience Questions <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="sec5PricePanel">
+                    <p class="body-text">• Would you buy it?</p>
+                    <p class="body-text">• Is it expensive?</p>
+                    <p class="body-text">• Where can you buy it?</p>
+                    <p class="body-text">• Is it worth the price?</p>
+                </div>
+            </section>
+
+            <!-- SECTION 6 -->
+            <section class="card" id="sec6" aria-labelledby="title-sec6">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">6</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec6">⚡ SECTION 6 – NUMBER HOT SEAT</h2>
+                            <div class="card-desc">The trainer asks quick number questions. Answer immediately!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 5 Minutes</div>
+                </div>
+
+                <div class="flash-wrap">
+                    <div class="flash-card" id="flashCard" role="button" tabindex="0" aria-label="Flashcard. Click or press space for next question.">
+                        <span style="font-size: 2rem;">⚡</span>
+                        <span id="flashText">How old are you?</span>
+                    </div>
+                    <div class="flash-progress" id="flashProgress"></div>
+                    <div class="flash-btns">
+                        <button class="btn-secondary" id="flashPrev" type="button">◂ Previous</button>
+                        <button class="btn-primary" id="flashNext" type="button">Next Question ▸</button>
+                        <button class="btn-secondary" id="flashShuffle" type="button">🔀 Shuffle</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HOME CHALLENGE -->
+            <section class="card" id="home" aria-labelledby="title-home" style="border-top: 4px solid var(--gold-bright);">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num" style="background: var(--gold-bright); color: var(--navy-dark);">🏠</div>
+                        <div>
+                            <h2 class="card-title" id="title-home">🎬 Home Challenge: My Numbers Poster</h2>
+                            <div class="card-desc">Choose 5 important numbers and prepare a 2-minute presentation!</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+                    <div style="background: var(--ivory-bg); border: 1px solid var(--gold-border); padding: 16px; border-radius: var(--radius-md);">
+                        <strong style="color: var(--navy-dark); display: block; margin-bottom: 6px;">Questions for Each Number:</strong>
+                        <p class="body-text" style="font-size: 0.88rem;">• What is the number?</p>
+                        <p class="body-text" style="font-size: 0.88rem;">• Why is it important?</p>
+                        <p class="body-text" style="font-size: 0.88rem;">• What story is connected to it?</p>
+                        <p class="body-text" style="font-size: 0.88rem;">• Would you like to change it?</p>
+                        <p class="body-text" style="font-size: 0.88rem;">• How does it make you feel?</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            Apti<span class="gold">Talent</span> · Class 5 — The Number Mission · Keep every student talking 🌍
+        </footer>
+    </div>
+
+    <!-- Sticky Bottom Progress Bar -->
+    <div class="lesson-progress-wrap" role="progressbar" aria-label="Lesson Progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="lesson-progress">
+            <div>Lesson progress</div>
+            <div class="track">
+                <div class="fill" id="progressFill"></div>
+            </div>
+            <div id="progressPct">0%</div>
+        </div>
+    </div>
+
+    <!-- Pure Class 5 Data Embed -->
+    <script>
+        window.classData = {
+          "className": "CLASS 5 – THE NUMBER MISSION",
+          "learningObjectives": [
+            "Ask and answer questions about age",
+            "Talk about birthdays and important numbers",
+            "Describe numbers in daily life",
+            "Compare ages and quantities",
+            "Speak confidently using numbers in conversations"
+          ],
+          "targetVocabulary": {
+            "numbers": ["1–100 (Revision)", "100–1000 (Speaking practice)"],
+            "ageAndTime": ["Age", "Years old", "Birthday", "Month", "Date", "Year", "Young", "Old", "Older", "Younger", "Same age"],
+            "numberWords": ["First", "Second", "Third", "Last", "Next", "More", "Less", "Equal", "Almost", "Exactly", "Around"]
+          },
+          "sections": [
+            {
+              "sectionNumber": 1,
+              "timerSeconds": 20,
+              "bingoClues": ["is 10 years old", "is 11 years old", "is 12 years old", "has a birthday this month", "has an older sibling", "has a younger sibling", "has more than two cousins", "likes the number 7", "has a lucky number"]
+            },
+            {
+              "sectionNumber": 4,
+              "allowedQuestions": ["Is this person older than 20?", "Is this person younger than 50?", "Is this person a student?", "Does this person work?", "Is this person famous?", "Is this person alive?"]
+            },
+            {
+              "sectionNumber": 5,
+              "speakingFrame": ["I think this costs about ₹500 because it looks big.", "I think it is cheaper than ₹1,000 because it is made of plastic."]
+            },
+            {
+              "sectionNumber": 6,
+              "questions": [
+                "How old are you?", "How many cousins do you have?", "What is your favourite number?",
+                "How many books are on your table?", "How many people are in your family?",
+                "How many languages do you know?", "How many hours do you sleep?",
+                "How many months are there in a year?", "What comes after 99?", "What is today's date?"
+              ]
+            }
+          ]
+        };
+    </script>
+    <!-- AptiTalent Shared Engine JS -->
+    <script src="../assets/engine.js"></script>
+</body>
+
+</html>

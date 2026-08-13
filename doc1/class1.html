@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AptiTalent · Class 1 — My World</title>
+    <!-- Google Fonts for Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AptiTalent Shared Design System -->
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+
+<body>
+    <!-- Background Accents -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Top Navigation -->
+    <nav class="topnav" aria-label="Main Navigation">
+        <div class="topnav-inner">
+            <a href="#" class="brand-mark">
+                <div class="brand-logo">A</div>
+                <div class="brand-name">Apti<span>Talent</span></div>
+            </a>
+            <div class="topnav-right">
+                <div class="xp-pill" id="xpPill" title="Speaking XP Score">
+                    <span class="xp-star">⭐</span>
+                    <span class="xp-val" id="xpVal">0</span> XP
+                </div>
+                <div class="section-dots" role="navigation" aria-label="Section Navigation">
+                    <a href="#sec1" class="dot-link active" data-sec="sec1" title="Section 1" aria-label="Section 1">1</a>
+                    <a href="#sec2" class="dot-link" data-sec="sec2" title="Section 2" aria-label="Section 2">2</a>
+                    <a href="#sec3" class="dot-link" data-sec="sec3" title="Section 3" aria-label="Section 3">3</a>
+                    <a href="#sec4" class="dot-link" data-sec="sec4" title="Section 4" aria-label="Section 4">4</a>
+                    <a href="#sec5" class="dot-link" data-sec="sec5" title="Section 5" aria-label="Section 5">5</a>
+                    <a href="#sec6" class="dot-link" data-sec="sec6" title="Section 6" aria-label="Section 6">6</a>
+                    <a href="#home" class="dot-link" data-sec="home" title="Home Challenge" aria-label="Home Challenge">🏠</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="hero-card">
+            <div class="hero-glow"></div>
+            <div class="eyebrow"><span class="pulse-dot"></span> Class 1 · Speaking Lab</div>
+            <h1 class="hero-title">👋 CLASS 1 – MY WORLD</h1>
+            <p class="hero-subtitle">Theme: <strong>Meeting New Friends</strong></p>
+            <div class="goals-grid">
+                <div class="goal-chip"><span class="check">✓</span> Introduce themselves</div>
+                <div class="goal-chip"><span class="check">✓</span> Ask for basic information</div>
+                <div class="goal-chip"><span class="check">✓</span> Introduce another person</div>
+                <div class="goal-chip"><span class="check">✓</span> Keep a conversation going using follow-up questions</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Containers -->
+    <div class="app-container">
+        <main class="main-content">
+
+            <!-- SECTION 1 -->
+            <section class="card" id="sec1" aria-labelledby="title-sec1">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec1">⚡ SECTION 1 – SPEED CONNECT (Icebreaker)</h2>
+                            <div class="card-desc">Students speak to as many classmates as possible.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 8 Minutes</div>
+                </div>
+
+                <!-- Classroom Timer Module -->
+                <div class="timer-wrap">
+                    <div class="timer-circle-box">
+                        <svg class="timer-svg" width="90" height="90" viewBox="0 0 70 70" aria-hidden="true">
+                            <circle cx="35" cy="35" r="30" stroke="#E2E8F0" stroke-width="6" fill="none" />
+                            <circle id="ringFg" cx="35" cy="35" r="30" stroke="#C5A059" stroke-width="6" fill="none"
+                                stroke-dasharray="188.5" stroke-dashoffset="0" stroke-linecap="round" />
+                        </svg>
+                        <div class="timer-num" id="timerNum">60</div>
+                    </div>
+                    <div class="timer-info">
+                        <div class="timer-round-label" id="roundLabel">Round 1 of 4</div>
+                        <p class="body-text" style="font-size: 0.86rem; margin-bottom: 0;">Every student has 60 seconds with one partner. Ask at least 4 questions!</p>
+                    </div>
+                    <button class="btn-primary" id="timerBtn" type="button">▶ Start 60s round</button>
+                    
+                    <!-- Visual Alert Banner when Timer Completes -->
+                    <div class="timer-alert-banner" id="alertBanner" role="alert">
+                        ⏰ TIME'S UP! Change partners for the next round!
+                    </div>
+                </div>
+
+                <div class="subhead">Question Bank (Tap to mark used)</div>
+                <div class="chip-grid" id="questionBank"></div>
+
+                <div class="subhead">Hint Card</div>
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="hintPanel">
+                    💡 Show follow-up questions <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="hintPanel">
+                    <p class="body-text">If your partner answers: <strong>"I like football."</strong></p>
+                    <div class="chip-grid">
+                        <span class="chip-btn">Why?</span>
+                        <span class="chip-btn">Who do you play with?</span>
+                        <span class="chip-btn">How often?</span>
+                        <span class="chip-btn">Which team do you support?</span>
+                    </div>
+                </div>
+
+                <div class="subhead">Example Dialogue</div>
+                <div class="dialogue">
+                    <div class="bubble a"><span class="who">Arjun</span>Hi! My name is Arjun. What's your name?</div>
+                    <div class="bubble b"><span class="who">Sarah</span>I'm Sarah. Nice to meet you.</div>
+                    <div class="bubble a"><span class="who">Arjun</span>Nice to meet you too. How old are you?</div>
+                    <div class="bubble b"><span class="who">Sarah</span>I'm eleven. What about you?</div>
+                    <div class="bubble a"><span class="who">Arjun</span>I'm twelve. What games do you like?</div>
+                    <div class="bubble b"><span class="who">Sarah</span>I like Minecraft. Why do you like it?</div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">🏆</span>
+                    <div>Challenge: <strong>Can you continue talking for 2 minutes without stopping?</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 2 -->
+            <section class="card" id="sec2" aria-labelledby="title-sec2">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec2">🔍 SECTION 2 – CLASS DETECTIVE</h2>
+                            <div class="card-desc">Collect information from classmates.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 12 Minutes</div>
+                </div>
+
+                <p class="body-text">Each student gets a Mission Card. Tap a clue once you find someone who matches!</p>
+                
+                <div class="subhead">Mission Card</div>
+                <div class="clue-grid" id="clueGrid"></div>
+                <div class="found-counter" id="foundCounter">0 of 8 found</div>
+
+                <div class="subhead">Rule: Answer with another question</div>
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="rulePanel">
+                    👀 View Wrong vs. Correct Example <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="rulePanel">
+                    <div class="dialogue">
+                        <div class="bubble a"><span class="who">✖ Incomplete Answer</span>"Do you like pizza?" → "Yes."</div>
+                        <div class="bubble b"><span class="who">✔ Full Conversation</span>"Do you like pizza?" → "Yes. Really? What's your favourite topping?"</div>
+                    </div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">⭐</span>
+                    <div>Speaking Bonus: Ask <strong>ONE follow-up question</strong> — get <strong>TWO points.</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 3 -->
+            <section class="card" id="sec3" aria-labelledby="title-sec3">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec3">🎤 SECTION 3 – GRAB THE MICROPHONE</h2>
+                            <div class="card-desc">Speak continuously.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 15 Minutes</div>
+                </div>
+
+                <p class="body-text">Preparation time: <strong>2 minutes</strong> · Speaking time: <strong>45 seconds</strong>.</p>
+
+                <div class="subhead">Topic Randomizer 🎲</div>
+                <div style="background: var(--ivory-bg); border: 1.5px solid var(--gold-border); border-radius: var(--radius-md); padding: 18px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-bottom: 16px;">
+                    <div id="topicDisplay" style="font-size: 1.15rem; font-weight: 800; color: var(--navy-dark);">My best friend</div>
+                    <button class="btn-primary" id="spinBtn" type="button">🎲 Pick Random Topic</button>
+                </div>
+
+                <div class="subhead">Prompt Card — Answer at least 4 prompts when speaking:</div>
+                <div class="chip-grid" id="promptWheel"></div>
+
+                <div class="subhead">Sample Presentation</div>
+                <div style="background: var(--gold-light); border-left: 4px solid var(--gold-primary); padding: 14px 18px; border-radius: var(--radius-sm); font-style: italic; color: var(--navy-dark); font-size: 0.95rem;">
+                    "My favourite food is biryani. I eat it every Sunday. My mother cooks it. It smells amazing. I like it because it is spicy."
+                </div>
+            </section>
+
+            <!-- SECTION 4 -->
+            <section class="card" id="sec4" aria-labelledby="title-sec4">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec4">🛠️ SECTION 4 – BUILD A BETTER QUESTION</h2>
+                            <div class="card-desc">Students receive boring questions. They must improve them.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <div class="subhead">Boring vs. Better Questions</div>
+                
+                <div style="margin-bottom: 14px;">
+                    <div class="body-text">😴 <strong>Original:</strong> "What's your name?"</div>
+                    <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="bq1Panel">
+                        ✨ Reveal Better Questions <span>▼</span>
+                    </button>
+                    <div class="reveal-panel" id="bq1Panel">
+                        <p class="body-text">• What does your name mean?</p>
+                        <p class="body-text">• Who gave you your name?</p>
+                        <p class="body-text">• Do you like your name?</p>
+                        <p class="body-text">• If you could change your name, what would it be?</p>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 14px;">
+                    <div class="body-text">😴 <strong>Original:</strong> "Where do you live?"</div>
+                    <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="bq2Panel">
+                        ✨ Reveal Better Questions <span>▼</span>
+                    </button>
+                    <div class="reveal-panel" id="bq2Panel">
+                        <p class="body-text">• What do you like about your place?</p>
+                        <p class="body-text">• What's the best place near your home?</p>
+                        <p class="body-text">• Who lives near you?</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5 -->
+            <section class="card" id="sec5" aria-labelledby="title-sec5">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">5</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec5">🤝 SECTION 5 – INTRODUCE YOUR FRIEND</h2>
+                            <div class="card-desc">Each student interviews one partner. Then introduces them.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <button class="reveal-btn" type="button" aria-expanded="false" aria-controls="friendPanel">
+                    👀 Compare Weak vs. Strong Introduction <span>▼</span>
+                </button>
+                <div class="reveal-panel" id="friendPanel">
+                    <div class="dialogue">
+                        <div class="bubble a"><span class="who">✖ Weak Intro</span>"This is Rahul."</div>
+                        <div class="bubble b">
+                            <span class="who">✔ Strong Intro</span>
+                            "This is Rahul. He is twelve years old. He likes football. His favourite food is dosa. He has one sister. He wants to become a pilot."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="challenge-box">
+                    <span class="ic">🚫📝</span>
+                    <div>Extra Challenge: <strong>Students may not read notes.</strong></div>
+                </div>
+            </section>
+
+            <!-- SECTION 6 -->
+            <section class="card" id="sec6" aria-labelledby="title-sec6">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">6</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec6">🔥 SECTION 6 – RAPID FIRE</h2>
+                            <div class="card-desc">The trainer asks quick questions. Students answer immediately.</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ Last 5 Minutes</div>
+                </div>
+
+                <div class="flash-wrap">
+                    <div class="flash-card" id="flashCard" role="button" tabindex="0" aria-label="Flashcard. Click or press space for next question.">
+                        <span style="font-size: 2rem;">🔥</span>
+                        <span id="flashText">What's your favourite colour?</span>
+                    </div>
+                    <div class="flash-progress" id="flashProgress"></div>
+                    <div class="flash-btns">
+                        <button class="btn-secondary" id="flashPrev" type="button">◂ Previous</button>
+                        <button class="btn-primary" id="flashNext" type="button">Next Question ▸</button>
+                        <button class="btn-secondary" id="flashShuffle" type="button">🔀 Shuffle</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HOME CHALLENGE -->
+            <section class="card" id="home" aria-labelledby="title-home" style="border-top: 4px solid var(--gold-bright);">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num" style="background: var(--gold-bright); color: var(--navy-dark);">🏠</div>
+                        <div>
+                            <h2 class="card-title" id="title-home">🎬 Home Challenge</h2>
+                            <div class="card-desc">Keep practising English after class!</div>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+                    <div style="background: var(--ivory-bg); border: 1px solid var(--gold-border); padding: 16px; border-radius: var(--radius-md); display: flex; gap: 12px;">
+                        <span style="font-size: 1.5rem;">📹</span>
+                        <div>
+                            <strong style="color: var(--navy-dark); display: block; margin-bottom: 2px;">Self-introduction video</strong>
+                            <span style="font-size: 0.88rem; color: var(--text-muted);">Record a 90-second video introducing yourself without reading notes.</span>
+                        </div>
+                    </div>
+                    <div style="background: var(--ivory-bg); border: 1px solid var(--gold-border); padding: 16px; border-radius: var(--radius-md); display: flex; gap: 12px;">
+                        <span style="font-size: 1.5rem;">👨‍👩‍👧</span>
+                        <div>
+                            <strong style="color: var(--navy-dark); display: block; margin-bottom: 2px;">Family interview</strong>
+                            <span style="font-size: 0.88rem; color: var(--text-muted);">Ask five questions to a family member in English.</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            Apti<span class="gold">Talent</span> · Class 1 — My World · Keep every student talking 🌍
+        </footer>
+    </div>
+
+    <!-- Sticky Bottom Progress Bar -->
+    <div class="lesson-progress-wrap" role="progressbar" aria-label="Lesson Progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="lesson-progress">
+            <div>Lesson progress</div>
+            <div class="track">
+                <div class="fill" id="progressFill"></div>
+            </div>
+            <div id="progressPct">0%</div>
+        </div>
+    </div>
+
+    <!-- Pure Class Data Embed for local file execution -->
+    <script>
+        window.classData = {
+          "className": "CLASS 1 – MY WORLD",
+          "theme": "Meeting New Friends",
+          "learningGoals": [
+            "Introduce themselves",
+            "Ask for basic information",
+            "Introduce another person",
+            "Keep a conversation going using follow-up questions"
+          ],
+          "sections": [
+            {
+              "sectionNumber": 1,
+              "timerSeconds": 60,
+              "questionBank": [
+                "What is your name?", "How old are you?", "Where are you from?",
+                "What is your favourite game?", "What is your favourite food?",
+                "Do you have pets?", "What do you like to do after school?", "What is your favourite subject?"
+              ]
+            },
+            {
+              "sectionNumber": 2,
+              "missionCardClues": [
+                "Find someone who... likes pizza",
+                "Find someone who... has a younger brother",
+                "Find someone who... wears glasses",
+                "Find someone who... likes cricket",
+                "Find someone who... has visited another state",
+                "Find someone who... woke up before 7 a.m.",
+                "Find someone who... likes drawing",
+                "Find someone who... can swim"
+              ]
+            },
+            {
+              "sectionNumber": 3,
+              "topicExamples": ["My best friend", "My favourite food", "My dream house", "My school", "My family", "My bedroom", "A funny day", "A movie I like"],
+              "promptCard": { "prompts": ["Who?", "What?", "Where?", "Why?", "When?", "How?"] }
+            },
+            {
+              "sectionNumber": 6,
+              "questions": [
+                "What's your favourite colour?", "If you were an animal?", "If you had one million rupees?",
+                "Which superpower?", "Which country?", "Favourite teacher?", "Favourite app?",
+                "Favourite festival?", "Dream job?", "One word to describe yourself?"
+              ]
+            }
+          ]
+        };
+    </script>
+    <!-- AptiTalent Shared Engine JS -->
+    <script src="../assets/engine.js"></script>
+</body>
+
+</html>

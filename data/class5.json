@@ -1,0 +1,201 @@
+{
+  "className": "CLASS 5 – THE NUMBER MISSION",
+  "theme": "Numbers Around Us",
+  "learningObjectives": [
+    "Ask and answer questions about age",
+    "Talk about birthdays and important numbers",
+    "Describe numbers in daily life",
+    "Compare ages and quantities",
+    "Speak confidently using numbers in conversations"
+  ],
+  "targetVocabulary": {
+    "numbers": ["1–100 (Revision)", "100–1000 (Speaking practice)"],
+    "ageAndTime": ["Age", "Years old", "Birthday", "Month", "Date", "Year", "Young", "Old", "Older", "Younger", "Same age"],
+    "numberWords": ["First", "Second", "Third", "Last", "Next", "More", "Less", "Equal", "Almost", "Exactly", "Around"]
+  },
+  "targetGrammar": {
+    "questionsAndStatements": [
+      "How old are you?",
+      "I am ___ years old.",
+      "He is...",
+      "She is...",
+      "We are...",
+      "When is your birthday?",
+      "My birthday is in...",
+      "I am older than...",
+      "She is younger than..."
+    ]
+  },
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "SECTION 1 – HUMAN BINGO (Find Someone Who...)",
+      "time": "10 minutes",
+      "objective": "Students ask questions to many classmates instead of waiting for turns.",
+      "instructions": [
+        "Each student receives a bingo grid.",
+        "They must walk around the virtual classroom and find classmates who match each clue.",
+        "A different student must sign each box."
+      ],
+      "bingoClues": [
+        "is 10 years old",
+        "is 11 years old",
+        "is 12 years old",
+        "has a birthday this month",
+        "has an older sibling",
+        "has a younger sibling",
+        "has more than two cousins",
+        "likes the number 7",
+        "has a lucky number"
+      ],
+      "speakingRule": "You cannot ask only one question. You must ask at least two follow-up questions.",
+      "exampleConversation": [
+        { "speaker": "A", "line": "How old are you?" },
+        { "speaker": "B", "line": "I am eleven years old." },
+        { "speaker": "A", "line": "When is your birthday?" },
+        { "speaker": "B", "line": "In December." },
+        { "speaker": "A", "line": "Do you like birthdays?" },
+        { "speaker": "B", "line": "Yes! Because I get gifts." }
+      ],
+      "challenge": "Speak to at least six classmates."
+    },
+    {
+      "sectionNumber": 2,
+      "title": "SECTION 2 – GUESS MY NUMBER STORY",
+      "time": "12 minutes",
+      "objective": "Use clues to describe numbers instead of saying them directly.",
+      "instructions": [
+        "Each student secretly chooses a number between 1 and 100.",
+        "Instead of saying it, they describe it. Others guess."
+      ],
+      "examples": [
+        {
+          "clues": ["It is more than 30.", "It is less than 40.", "It is an even number.", "It has two digits.", "It is my favourite number."],
+          "answer": "36"
+        },
+        {
+          "clues": ["It is bigger than 50.", "It is smaller than 60.", "It is an odd number.", "It comes after 52."],
+          "answer": "53"
+        }
+      ],
+      "challenge": "Give five clues before anyone guesses.",
+      "extension": "Students create clues for classmates."
+    },
+    {
+      "sectionNumber": 3,
+      "title": "SECTION 3 – NUMBER DETECTIVE",
+      "time": "15 minutes",
+      "objective": "Students discover interesting facts using interview questions.",
+      "instructions": [
+        "Every student chooses three important numbers from their life.",
+        "Examples: Age, House number, Favourite number, Birth date, Lucky number, Jersey number, Roll number, Number of cousins, Books read, Countries visited, Pets",
+        "The class interviews them."
+      ],
+      "presentationGuide": [
+        "My first number is...",
+        "It is important because...",
+        "My second number is...",
+        "It reminds me of...",
+        "My third number is..."
+      ],
+      "example": "My favourite number is eight. I was born on the eighth. I think it is lucky. I also wear jersey number eight.",
+      "audienceQuestions": [
+        "Why is that number important?",
+        "Would you change it?",
+        "Do your parents like that number?",
+        "What happened on that day?"
+      ],
+      "challenge": "Explain why every number matters."
+    },
+    {
+      "sectionNumber": 4,
+      "title": "SECTION 4 – AGE GUESSING GAME",
+      "time": "10 minutes",
+      "objective": "Practise asking logical questions.",
+      "instructions": [
+        "One student secretly thinks of a famous person, cartoon character or family member.",
+        "The class guesses the age."
+      ],
+      "allowedQuestions": [
+        "Is this person older than 20?",
+        "Is this person younger than 50?",
+        "Is this person a student?",
+        "Does this person work?",
+        "Is this person famous?",
+        "Is this person alive?"
+      ],
+      "example": {
+        "clue": "I am thinking about someone.",
+        "dialogue": [
+          { "q": "Is this person older than 30?", "a": "Yes." },
+          { "q": "Older than 50?", "a": "No." },
+          { "q": "Is this person an actor?", "a": "Yes." },
+          { "q": "Guess!", "a": "..." }
+        ]
+      },
+      "challenge": "Students must ask comparison questions, not random guesses."
+    },
+    {
+      "sectionNumber": 5,
+      "title": "SECTION 5 – THE PRICE IS RIGHT",
+      "time": "8 minutes",
+      "objective": "Use numbers in real-life speaking.",
+      "instructions": [
+        "The trainer shows everyday items (School bag, Water bottle, Cricket bat, Chocolate, Notebook, Bicycle, Headphones).",
+        "Students estimate the price and explain their reasoning."
+      ],
+      "speakingFrame": [
+        "I think this costs about ₹500 because it looks big.",
+        "I think it is cheaper than ₹1,000 because it is made of plastic."
+      ],
+      "audienceQuestions": [
+        "Would you buy it?",
+        "Is it expensive?",
+        "Where can you buy it?",
+        "Is it worth the price?"
+      ],
+      "challenge": "Convince the class that your estimate is the most accurate."
+    },
+    {
+      "sectionNumber": 6,
+      "title": "SECTION 6 – NUMBER HOT SEAT",
+      "time": "5 minutes",
+      "instructions": "The trainer asks quick questions. Answer immediately.",
+      "questions": [
+        "How old are you?",
+        "How many cousins do you have?",
+        "What is your favourite number?",
+        "How many books are on your table?",
+        "How many people are in your family?",
+        "How many languages do you know?",
+        "How many hours do you sleep?",
+        "How many months are there in a year?",
+        "What comes after 99?",
+        "What is today's date?"
+      ]
+    }
+  ],
+  "homeChallenge": {
+    "title": "My Numbers Poster",
+    "description": "Choose five numbers that are important in your life. For each number explain:",
+    "questions": [
+      "What is the number?",
+      "Why is it important?",
+      "What story is connected to it?",
+      "Would you like to change it?",
+      "How does it make you feel?"
+    ]
+  },
+  "trainerNotes": {
+    "expansionPrompts": {
+      "trigger": "I am 11 years old.",
+      "prompts": [
+        "When is your birthday?",
+        "Are you the oldest or youngest in your family?",
+        "What can an 11-year-old do that a 5-year-old cannot?",
+        "What do you want to learn before you turn 12?",
+        "If you could stay one age forever, which age would you choose and why?"
+      ]
+    }
+  }
+}

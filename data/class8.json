@@ -1,0 +1,188 @@
+{
+  "className": "CLASS 8 – TIME MASTERS",
+  "theme": "Time, Routines & Planning Your Day",
+  "learningObjectives": [
+    "Ask and answer questions about time",
+    "Describe their daily schedule",
+    "Make and discuss plans",
+    "Compare routines with classmates",
+    "Give reasons using because"
+  ],
+  "targetVocabulary": {
+    "time": ["Clock", "Hour", "Minute", "Morning", "Afternoon", "Evening", "Night", "Midnight", "Noon"],
+    "timeExpressions": ["O'clock", "Half past", "Quarter past", "Quarter to", "Before", "After", "Early", "Late", "On time", "Usually", "Sometimes", "Always", "Never"],
+    "dailyActivities": ["Wake up", "Brush my teeth", "Take a shower", "Have breakfast", "Go to school", "Study", "Play", "Watch TV", "Read", "Sleep", "Do homework", "Exercise"]
+  },
+  "targetGrammar": {
+    "questionsAndStatements": [
+      "What time is it?",
+      "What time do you...?",
+      "I wake up at...",
+      "I usually...",
+      "I never...",
+      "He wakes up at...",
+      "She goes to...",
+      "Because..."
+    ]
+  },
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "SECTION 1 – FIND SOMEONE WHO... (TIME EDITION)",
+      "time": "10 minutes",
+      "objective": "Students interview multiple classmates about their routines.",
+      "instructions": [
+        "Each student receives a challenge sheet."
+      ],
+      "challengeSheet": [
+        "wakes up before 6:30.",
+        "sleeps after 10:00.",
+        "studies before breakfast.",
+        "eats breakfast after 8:00.",
+        "exercises every morning.",
+        "goes to bed before 9:30.",
+        "reads before sleeping.",
+        "plays outside every evening."
+      ],
+      "rules": [
+        "Students must ask at least three questions to every partner.",
+        "No repeating the same partner."
+      ],
+      "questionBank": [
+        "What time do you wake up?",
+        "What time do you eat breakfast?",
+        "When do you study?",
+        "Do you sleep early?",
+        "Why do you wake up so early?"
+      ],
+      "exampleConversation": [
+        { "speaker": "A", "line": "What time do you wake up?" },
+        { "speaker": "B", "line": "I wake up at six o'clock." },
+        { "speaker": "A", "line": "Why so early?" },
+        { "speaker": "B", "line": "Because I go for swimming practice." },
+        { "speaker": "A", "line": "How long do you swim?" }
+      ],
+      "challenge": "Find six different classmates."
+    },
+    {
+      "sectionNumber": 2,
+      "title": "SECTION 2 – MY CRAZY DAILY SCHEDULE",
+      "time": "15 minutes",
+      "objective": "Students organize a mixed-up routine and explain it.",
+      "instructions": [
+        "Each team receives activity cards (🛏 Wake up, 🦷 Brush teeth, 🍳 Breakfast, 🏫 School, ⚽ Football, 📚 Homework, 📖 Reading, 😴 Sleep).",
+        "The cards are mixed up. Students arrange them into a logical day."
+      ],
+      "discussionQuestions": [
+        "Why did you put breakfast before school?",
+        "Can homework come after dinner?",
+        "When do you play?",
+        "What happens if you sleep at midnight?"
+      ],
+      "speakingChallenge": "One student explains the team's schedule.",
+      "example": "We wake up at 6:30. Then we brush our teeth. At seven we eat breakfast. School starts at eight.",
+      "bonusChallenge": "Create the funniest schedule possible."
+    },
+    {
+      "sectionNumber": 3,
+      "title": "SECTION 3 – TIME DETECTIVE",
+      "time": "12 minutes",
+      "objective": "Guess the person's routine by asking questions.",
+      "instructions": [
+        "One student secretly chooses a daily activity.",
+        "The class asks questions."
+      ],
+      "allowedQuestions": [
+        "Do you do it in the morning?",
+        "Do you do it every day?",
+        "Do you do it at school?",
+        "Does it take more than one hour?",
+        "Can you do it alone?",
+        "Do you enjoy it?",
+        "Is it before dinner?"
+      ],
+      "example": {
+        "clue": "I do this every day.",
+        "questions": ["Do you do it before school? Yes.", "Does it take five minutes? Yes.", "Do you use toothpaste? Yes."],
+        "answer": "Brush teeth."
+      },
+      "rule": "Minimum five questions before guessing."
+    },
+    {
+      "sectionNumber": 4,
+      "title": "SECTION 4 – PLAN OUR PERFECT DAY",
+      "time": "13 minutes",
+      "objective": "Negotiate and make a group schedule.",
+      "instructions": [
+        "Groups of 3–4 students plan a 'Perfect Saturday.'",
+        "They have to agree on a timetable."
+      ],
+      "activityChoices": [
+        "Movie", "Picnic", "Football", "Swimming", "Gaming", "Reading", "Shopping", "Restaurant", "Park", "Zoo", "Museum", "Ice cream"
+      ],
+      "rules": [
+        "Every student must suggest at least two activities.",
+        "The group must agree on one final timetable."
+      ],
+      "exampleTimetable": [
+        "9:00 – Breakfast",
+        "10:00 – Cricket",
+        "12:30 – Lunch",
+        "2:00 – Movie",
+        "5:00 – Ice cream",
+        "7:00 – Dinner"
+      ],
+      "discussionQuestions": [
+        "Why did you choose cricket first?",
+        "Why not go to the movie in the morning?",
+        "Which activity is the most exciting?"
+      ],
+      "speakingGoal": "Present the final schedule."
+    },
+    {
+      "sectionNumber": 5,
+      "title": "SECTION 5 – WHOSE ROUTINE IS IT?",
+      "time": "5 minutes",
+      "objective": "Listen carefully and identify classmates.",
+      "instructions": [
+        "Each student secretly writes three facts.",
+        "Trainer reads the facts. Students guess."
+      ],
+      "exampleFacts": [
+        "I wake up at 5:30.",
+        "I play badminton every morning.",
+        "I sleep at 9:00."
+      ],
+      "speakingExtension": "After guessing, ask one more question."
+    },
+    {
+      "sectionNumber": 6,
+      "title": "SECTION 6 – RAPID FIRE",
+      "time": "5 minutes",
+      "instructions": "Answer immediately.",
+      "questions": [
+        "What time do you wake up?",
+        "What time does school start?",
+        "When do you eat dinner?",
+        "How many hours do you sleep?",
+        "Do you like mornings or nights?",
+        "When do you study best?",
+        "If you had one free hour today, what would you do?",
+        "What is the busiest time of your day?"
+      ]
+    }
+  ],
+  "homeChallenge": {
+    "title": "My 24-Hour Challenge",
+    "description": "Prepare a 2-minute presentation about your daily routine.",
+    "questions": [
+      "What time do you wake up?",
+      "What do you do first?",
+      "Which activity do you enjoy the most?",
+      "Which activity do you dislike?",
+      "What would you like to change?",
+      "How do you manage your time?"
+    ],
+    "bonus": "Ask one family member about their routine and compare it with yours."
+  }
+}

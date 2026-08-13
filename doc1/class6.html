@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AptiTalent · Class 6 — The Ultimate English Game Show</title>
+    <!-- Google Fonts for Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AptiTalent Shared Design System -->
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+
+<body>
+    <!-- Background Accents -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- Top Navigation -->
+    <nav class="topnav" aria-label="Main Navigation">
+        <div class="topnav-inner">
+            <a href="#" class="brand-mark">
+                <div class="brand-logo">A</div>
+                <div class="brand-name">Apti<span>Talent</span></div>
+            </a>
+            <div class="topnav-right">
+                <div class="xp-pill" id="xpPill" title="Speaking XP Score">
+                    <span class="xp-star">⭐</span>
+                    <span class="xp-val" id="xpVal">0</span> XP
+                </div>
+                <div class="section-dots" role="navigation" aria-label="Section Navigation">
+                    <a href="#vocab" class="dot-link active" data-sec="vocab" title="Skills Revised" aria-label="Skills Revised">📚</a>
+                    <a href="#sec1" class="dot-link" data-sec="sec1" title="Section 1" aria-label="Section 1">1</a>
+                    <a href="#sec2" class="dot-link" data-sec="sec2" title="Section 2" aria-label="Section 2">2</a>
+                    <a href="#sec3" class="dot-link" data-sec="sec3" title="Section 3" aria-label="Section 3">3</a>
+                    <a href="#sec4" class="dot-link" data-sec="sec4" title="Section 4" aria-label="Section 4">4</a>
+                    <a href="#sec5" class="dot-link" data-sec="sec5" title="Section 5" aria-label="Section 5">5</a>
+                    <a href="#sec6" class="dot-link" data-sec="sec6" title="Section 6" aria-label="Section 6">6</a>
+                    <a href="#home" class="dot-link" data-sec="home" title="Home Challenge" aria-label="Home Challenge">🏠</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="hero-card">
+            <div class="hero-glow"></div>
+            <div class="eyebrow"><span class="pulse-dot"></span> Class 6 · Speaking Lab</div>
+            <h1 class="hero-title">🏆 CLASS 6 – THE ULTIMATE ENGLISH GAME SHOW</h1>
+            <p class="hero-subtitle">Theme: <strong>🎉 Speak • Think • Win!</strong></p>
+            <div class="goals-grid">
+                <div class="goal-chip"><span class="check">✓</span> Speak confidently without reading</div>
+                <div class="goal-chip"><span class="check">✓</span> Ask better questions</div>
+                <div class="goal-chip"><span class="check">✓</span> Listen carefully</div>
+                <div class="goal-chip"><span class="check">✓</span> Describe people and objects</div>
+                <div class="goal-chip"><span class="check">✓</span> Work as a team &amp; think quickly</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Containers -->
+    <div class="app-container">
+        <main class="main-content">
+
+            <!-- SKILLS REVISED LAB -->
+            <section class="card" id="vocab" aria-labelledby="title-vocab">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">📚</div>
+                        <div>
+                            <h2 class="card-title" id="title-vocab">Skills Being Revised (Classes 1–5)</h2>
+                            <div class="card-desc">Review foundational skills tested during the Game Show!</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="subhead">Revised Skill Topics</div>
+                <div class="chip-grid" id="vocabSkills"></div>
+            </section>
+
+            <!-- SECTION 1 -->
+            <section class="card" id="sec1" aria-labelledby="title-sec1">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">1</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec1">⚡ SECTION 1 – SPEED CONNECT REVISION</h2>
+                            <div class="card-desc">Complete quick 20-second speaking challenges with your partners!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <!-- Classroom Timer Module -->
+                <div class="timer-wrap">
+                    <div class="timer-circle-box">
+                        <svg class="timer-svg" width="90" height="90" viewBox="0 0 70 70" aria-hidden="true">
+                            <circle cx="35" cy="35" r="30" stroke="#E2E8F0" stroke-width="6" fill="none" />
+                            <circle id="ringFg" cx="35" cy="35" r="30" stroke="#C5A059" stroke-width="6" fill="none"
+                                stroke-dasharray="188.5" stroke-dashoffset="0" stroke-linecap="round" />
+                        </svg>
+                        <div class="timer-num" id="timerNum">20</div>
+                    </div>
+                    <div class="timer-info">
+                        <div class="timer-round-label">20-Second Game Show Round</div>
+                        <p class="body-text" style="font-size: 0.86rem; margin-bottom: 0;">Complete each revision challenge in 20 seconds!</p>
+                    </div>
+                    <button class="btn-primary" id="timerBtn" type="button">▶ Start 20s Timer</button>
+                    
+                    <div class="timer-alert-banner" id="alertBanner" role="alert">
+                        ⏰ TIME'S UP! Move to the next revision challenge!
+                    </div>
+                </div>
+
+                <div class="subhead">Revision Challenge Cards</div>
+                <div class="clue-grid" id="categoriesSec1"></div>
+                <div class="found-counter" id="foundCounter1">0 of 5 completed</div>
+            </section>
+
+            <!-- SECTION 2 -->
+            <section class="card" id="sec2" aria-labelledby="title-sec2">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">2</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec2">🕵️ SECTION 2 – MYSTERY DETECTIVE</h2>
+                            <div class="card-desc">Ask meaningful Yes/No questions to identify mystery objects!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 12 Minutes</div>
+                </div>
+
+                <div class="subhead">Suggested Guessing Questions</div>
+                <div class="chip-grid" id="questionsSec2"></div>
+            </section>
+
+            <!-- SECTION 3 -->
+            <section class="card" id="sec3" aria-labelledby="title-sec3">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">3</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec3">🏷️ SECTION 3 – SHOW &amp; SELL</h2>
+                            <div class="card-desc">Give a 1-minute sales pitch to convince the class!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 15 Minutes</div>
+                </div>
+
+                <div class="subhead">Sales Pitch Checklist</div>
+                <div class="chip-grid" id="promptsSec3"></div>
+            </section>
+
+            <!-- SECTION 4 -->
+            <section class="card" id="sec4" aria-labelledby="title-sec4">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">4</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec4">🔢 SECTION 4 – AGE &amp; NUMBER CHALLENGE</h2>
+                            <div class="card-desc">Ask comparison questions to solve number and age riddles!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <div class="subhead">Allowed Comparison Questions</div>
+                <div class="chip-grid" id="questionsSec4"></div>
+            </section>
+
+            <!-- SECTION 5 -->
+            <section class="card" id="sec5" aria-labelledby="title-sec5">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">5</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec5">🚀 SECTION 5 – DESIGN &amp; PRESENTATION</h2>
+                            <div class="card-desc">Present a creative invention using complete sentences!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 10 Minutes</div>
+                </div>
+
+                <div class="subhead">Presentation Sentence Frames</div>
+                <div class="chip-grid" id="frameSec5"></div>
+            </section>
+
+            <!-- SECTION 6 -->
+            <section class="card" id="sec6" aria-labelledby="title-sec6">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num">6</div>
+                        <div>
+                            <h2 class="card-title" id="title-sec6">🔥 SECTION 6 – RAPID FIRE GAME SHOW</h2>
+                            <div class="card-desc">Answer quick questions across all Class 1–5 topics!</div>
+                        </div>
+                    </div>
+                    <div class="time-badge">⏱ 5 Minutes</div>
+                </div>
+
+                <div class="flash-wrap">
+                    <div class="flash-card" id="flashCard" role="button" tabindex="0" aria-label="Flashcard. Click or press space for next question.">
+                        <span style="font-size: 2rem;">🏆</span>
+                        <span id="flashText">What is your name?</span>
+                    </div>
+                    <div class="flash-progress" id="flashProgress"></div>
+                    <div class="flash-btns">
+                        <button class="btn-secondary" id="flashPrev" type="button">◂ Previous</button>
+                        <button class="btn-primary" id="flashNext" type="button">Next Question ▸</button>
+                        <button class="btn-secondary" id="flashShuffle" type="button">🔀 Shuffle</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HOME CHALLENGE -->
+            <section class="card" id="home" aria-labelledby="title-home" style="border-top: 4px solid var(--gold-bright);">
+                <div class="card-header">
+                    <div class="card-header-left">
+                        <div class="step-num" style="background: var(--gold-bright); color: var(--navy-dark);">🏠</div>
+                        <div>
+                            <h2 class="card-title" id="title-home">🎬 Home Challenge: Ultimate English Champion Video</h2>
+                            <div class="card-desc">Record a 2-minute video presentation revising everything learned in Classes 1–5!</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            Apti<span class="gold">Talent</span> · Class 6 — The Ultimate English Game Show · Keep every student talking 🌍
+        </footer>
+    </div>
+
+    <!-- Sticky Bottom Progress Bar -->
+    <div class="lesson-progress-wrap" role="progressbar" aria-label="Lesson Progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="lesson-progress">
+            <div>Lesson progress</div>
+            <div class="track">
+                <div class="fill" id="progressFill"></div>
+            </div>
+            <div id="progressPct">0%</div>
+        </div>
+    </div>
+
+    <!-- Pure Class 6 Data Embed -->
+    <script>
+        window.classData = {
+          "className": "CLASS 6 – THE ULTIMATE ENGLISH GAME SHOW",
+          "learningObjectives": [
+            "Speak confidently without reading",
+            "Ask better questions",
+            "Listen carefully",
+            "Describe people and objects",
+            "Work as a team",
+            "Think quickly in English"
+          ],
+          "skillsBeingRevised": [
+            "Greetings", "Introductions", "Family", "Classroom Objects",
+            "Colours", "Shapes", "Numbers", "Age", "Describing Objects",
+            "Asking Questions", "Introducing Others"
+          ],
+          "sections": [
+            {
+              "sectionNumber": 1,
+              "timerSeconds": 20,
+              "categories": [
+                "Introduce yourself",
+                "Ask about family",
+                "Describe an object",
+                "Guess a number",
+                "Ask a follow-up question"
+              ]
+            },
+            {
+              "sectionNumber": 2,
+              "suggestedQuestions": ["Is it big?", "Is it made of plastic?", "Can you write with it?", "Do you use it every day?", "Is it colourful?"]
+            },
+            {
+              "sectionNumber": 3,
+              "promptCard": ["What is it?", "Why is it useful?", "What colour and shape is it?", "How much does it cost?", "Why should we buy it?"]
+            },
+            {
+              "sectionNumber": 4,
+              "allowedQuestions": ["Is this person older than 20?", "Is this person a student?", "Is it an even number?", "Does it have two digits?"]
+            },
+            {
+              "sectionNumber": 5,
+              "speakingFrame": ["This is my dream invention.", "It is made of...", "It is useful because...", "My favourite part is..."]
+            },
+            {
+              "sectionNumber": 6,
+              "questions": [
+                "What is your name?", "How old are you?", "Who is the funniest person in your family?",
+                "What is your favourite colour?", "What shape is a football?", "What comes after 99?",
+                "What is on your table?", "What is your dream job?"
+              ]
+            }
+          ]
+        };
+    </script>
+    <!-- AptiTalent Shared Engine JS -->
+    <script src="../assets/engine.js"></script>
+</body>
+
+</html>

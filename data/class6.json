@@ -1,0 +1,100 @@
+{
+  "className": "CLASS 6 – THE ULTIMATE ENGLISH GAME SHOW",
+  "theme": "🎉 Speak • Think • Win!",
+  "note": "This class has no new grammar. Everything is learnt through games.",
+  "learningObjectives": [
+    "Speak confidently without reading",
+    "Ask better questions",
+    "Listen carefully",
+    "Describe people and objects",
+    "Work as a team",
+    "Think quickly in English"
+  ],
+  "skillsBeingRevised": [
+    "Greetings",
+    "Introductions",
+    "Family",
+    "Classroom Objects",
+    "Colours",
+    "Shapes",
+    "Numbers",
+    "Age",
+    "Describing Objects",
+    "Asking Questions",
+    "Introducing Others"
+  ],
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "SECTION 1 – SPEED CONNECT (Revision)",
+      "timerSeconds": 20,
+      "categories": [
+        "Introduce yourself",
+        "Ask about family",
+        "Describe an object",
+        "Guess a number",
+        "Ask a follow-up question"
+      ]
+    },
+    {
+      "sectionNumber": 2,
+      "title": "SECTION 2 – MYSTERY DETECTIVE (Revision)",
+      "suggestedQuestions": [
+        "Is it big?",
+        "Is it made of plastic?",
+        "Can you write with it?",
+        "Do you use it every day?",
+        "Is it colourful?"
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "title": "SECTION 3 – SHOW & SELL (Revision)",
+      "promptCard": [
+        "What is it?",
+        "Why is it useful?",
+        "What colour and shape is it?",
+        "How much does it cost?",
+        "Why should we buy it?"
+      ]
+    },
+    {
+      "sectionNumber": 4,
+      "title": "SECTION 4 – AGE & NUMBER CHALLENGE",
+      "allowedQuestions": [
+        "Is this person older than 20?",
+        "Is this person a student?",
+        "Is it an even number?",
+        "Does it have two digits?"
+      ]
+    },
+    {
+      "sectionNumber": 5,
+      "title": "SECTION 5 – DESIGN & PRESENTATION",
+      "speakingFrame": [
+        "This is my dream invention.",
+        "It is made of...",
+        "It is useful because...",
+        "My favourite part is..."
+      ]
+    },
+    {
+      "sectionNumber": 6,
+      "title": "SECTION 6 – RAPID FIRE GAME SHOW",
+      "questions": [
+        "What is your name?",
+        "How old are you?",
+        "Who is the funniest person in your family?",
+        "What is your favourite colour?",
+        "What shape is a football?",
+        "What comes after 99?",
+        "What is on your table?",
+        "What is your dream job?"
+      ]
+    }
+  ],
+  "homeChallenge": {
+    "title": "Ultimate English Champion Video",
+    "description": "Record a 2-minute presentation revising everything learned in Classes 1–5!"
+  }
+}

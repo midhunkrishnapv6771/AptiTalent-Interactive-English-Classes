@@ -1,0 +1,207 @@
+{
+  "className": "CLASS 4 – COLOUR DETECTIVES & SHAPE MASTERS",
+  "theme": "Describe • Imagine • Create",
+  "learningObjectives": [
+    "Identify common colours and shapes",
+    "Describe an object using complete sentences",
+    "Use It is... and It has... naturally",
+    "Ask follow-up questions",
+    "Listen carefully and recreate a picture from spoken instructions"
+  ],
+  "targetVocabulary": {
+    "colours": ["Red", "Blue", "Green", "Yellow", "Orange", "Purple", "Pink", "Black", "White", "Brown", "Grey", "Gold", "Silver"],
+    "shapes": ["Circle", "Square", "Rectangle", "Triangle", "Oval", "Star", "Heart", "Diamond", "Cylinder", "Cube", "Sphere", "Cone"],
+    "describingWords": ["Bright", "Dark", "Colourful", "Tiny", "Huge", "Long", "Short", "Curved", "Straight", "Thick", "Thin", "Smooth", "Rough", "Beautiful", "Strange", "Useful"],
+    "positionWords": ["Above", "Below", "Next to", "Between", "Inside", "Outside", "Near", "Far", "On", "Under"]
+  },
+  "targetGrammar": {
+    "statements": ["It is...", "It has...", "It looks...", "It can..."]
+  },
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "SECTION 1 – DESCRIBE IT, DON'T NAME IT",
+      "time": "10 minutes",
+      "objective": "Students learn to describe instead of simply naming.",
+      "instructions": [
+        "Each student secretly chooses one object near them.",
+        "They cannot say its name. Instead, they describe it.",
+        "The class guesses."
+      ],
+      "speakingFormula": [
+        "It is...",
+        "It has...",
+        "It is used for...",
+        "It looks...",
+        "You can find it..."
+      ],
+      "examples": [
+        {
+          "clues": ["It is blue.", "It is round.", "It has numbers.", "It has two hands.", "It is on my wall."],
+          "answer": "Clock"
+        },
+        {
+          "clues": ["It is black.", "It has many buttons.", "It is on my desk.", "I use it every day."],
+          "answer": "Keyboard"
+        }
+      ],
+      "challenge": "Minimum five clues before anyone guesses. No clue may contain the object's name.",
+      "extensionQuestions": [
+        "Where did you get it?",
+        "How often do you use it?",
+        "Would you recommend it?"
+      ]
+    },
+    {
+      "sectionNumber": 2,
+      "title": "SECTION 2 – PARTNER ARTIST",
+      "time": "15 minutes",
+      "objective": "Give clear instructions using colours, shapes and position words.",
+      "instructions": [
+        "Students work in pairs.",
+        "Student A secretly looks at a picture.",
+        "Student B cannot see it.",
+        "Student A explains the picture.",
+        "Student B draws only by listening.",
+        "After five minutes they compare the drawings."
+      ],
+      "sentenceStarters": ["Draw...", "Add...", "Put...", "Make...", "Colour...", "Next to...", "Above...", "Below...", "Inside..."],
+      "exampleConversation": {
+        "speakerA": "Draw a big blue circle. Inside the circle draw a small yellow star. Above the circle draw a red triangle. Next to the triangle draw two green leaves.",
+        "speakerBQuestions": ["How big?", "Where exactly?", "Should the star touch the circle?"]
+      },
+      "challenge": "The artist cannot use hand gestures. Only English.",
+      "discussionQuestions": [
+        "Which instructions were easy?",
+        "Which instructions were confusing?",
+        "How could they be improved?"
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "title": "SECTION 3 – ALIEN CREATOR",
+      "time": "15 minutes",
+      "objective": "Use It has... to describe unusual creatures.",
+      "instructions": [
+        "Students invent a funny alien.",
+        "They draw it in three minutes.",
+        "Then present it."
+      ],
+      "promptCard": [
+        "What is its name?",
+        "What colour is it?",
+        "How many eyes does it have?",
+        "How many legs?",
+        "Can it fly?",
+        "What does it eat?",
+        "Where does it live?",
+        "Why is it unusual?"
+      ],
+      "example": "My alien is called Zogo. It is purple. It has three eyes. It has six legs. It has two tails. It eats pizza. It lives on Mars. It is very friendly.",
+      "audienceQuestions": [
+        "Why does it have six legs?",
+        "Can it swim?",
+        "Does it have friends?",
+        "Is it dangerous?",
+        "What games does it play?"
+      ],
+      "challenge": "Describe using at least eight sentences."
+    },
+    {
+      "sectionNumber": 4,
+      "title": "SECTION 4 – MYSTERY DRAWING",
+      "time": "10 minutes",
+      "objective": "Practise asking questions to discover a hidden picture.",
+      "instructions": [
+        "One student secretly draws a simple object.",
+        "The class cannot see it.",
+        "Everyone asks questions."
+      ],
+      "exampleQuestions": [
+        "Is it round?",
+        "Is it square?",
+        "Does it have wheels?",
+        "Is it red?",
+        "Can we eat it?",
+        "Can it move?",
+        "Does it have windows?",
+        "Is it bigger than a book?"
+      ],
+      "example": {
+        "studentClue": "It has four wheels.",
+        "questions": ["Is it blue?", "Can people sit inside it?", "Does it have doors?"],
+        "answer": "Car"
+      },
+      "rule": "Students must ask at least four questions before guessing."
+    },
+    {
+      "sectionNumber": 5,
+      "title": "SECTION 5 – DESIGN CHALLENGE",
+      "time": "10 minutes",
+      "objective": "Describe and justify a creative design.",
+      "instructions": [
+        "Students become designers.",
+        "Choose one: 🎒 A new school bag, 🏠 Dream house, 🤖 Robot, 🚗 Future car, 👟 Shoes, 🪁 Kite, 🎂 Birthday cake",
+        "Draw it quickly.",
+        "Present it."
+      ],
+      "presentationGuide": [
+        "It is...",
+        "It has...",
+        "It is made of...",
+        "It is useful because...",
+        "My favourite part is..."
+      ],
+      "example": "This is my dream school bag. It is blue and black. It has ten pockets. It has solar panels. It has a laptop charger. It is useful because students can carry everything.",
+      "audienceQuestions": [
+        "Why did you choose those colours?",
+        "Who will use it?",
+        "Would you buy it?",
+        "How much would it cost?"
+      ]
+    },
+    {
+      "sectionNumber": 6,
+      "title": "SECTION 6 – COLOUR HUNT RELAY",
+      "time": "5 minutes",
+      "instructions": "The trainer announces missions.",
+      "missions": [
+        "Find something with three colours.",
+        "Find something shaped like a circle.",
+        "Find something that is mostly black.",
+        "Find something that has more than one shape.",
+        "Find something with a pattern.",
+        "Find something made of wood."
+      ],
+      "rule": "Each student must bring the object and describe it before earning a point."
+    }
+  ],
+  "homeChallenge": {
+    "title": "My Favourite Object Poster",
+    "description": "Choose one object at home. Draw it or take a photo. Prepare a 90-second presentation answering:",
+    "questions": [
+      "What is it?",
+      "What colour is it?",
+      "What shape is it?",
+      "What does it have?",
+      "Where is it?",
+      "Why do you like it?",
+      "What makes it special?"
+    ]
+  },
+  "trainerNotes": {
+    "encourageExpansion": {
+      "trigger": "It is red.",
+      "prompts": [
+        "Is it light red or dark red?",
+        "What shape is it?",
+        "What is it made of?",
+        "Does it have any patterns?",
+        "What does it remind you of?",
+        "Where do you usually see it?",
+        "Who uses it?",
+        "Why did you choose this colour?"
+      ]
+    }
+  }
+}

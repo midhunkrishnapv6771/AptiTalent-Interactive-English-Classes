@@ -1,0 +1,151 @@
+{
+  "className": "CLASS 2 – MY FAMILY & MY PEOPLE",
+  "theme": "Family, Relationships & People Around Us",
+  "learningObjectives": [
+    "Talk about family members",
+    "Describe people using simple sentences",
+    "Ask and answer questions about families",
+    "Introduce another person's family",
+    "Use He is... She is... They are... naturally"
+  ],
+  "targetVocabulary": {
+    "immediateFamily": ["Mother", "Father", "Brother", "Sister", "Grandmother", "Grandfather", "Uncle", "Aunt", "Cousin", "Baby", "Parents", "Grandparents"],
+    "describingWords": ["Funny", "Kind", "Strict", "Smart", "Friendly", "Helpful", "Tall", "Short", "Young", "Old", "Busy", "Calm"],
+    "usefulVerbs": ["Likes", "Loves", "Works", "Cooks", "Plays", "Reads", "Watches", "Helps", "Lives", "Studies"]
+  },
+  "targetGrammar": {
+    "sentenceStructures": [
+      "He is...",
+      "She is...",
+      "They are...",
+      "He likes...",
+      "She likes...",
+      "They live...",
+      "He works...",
+      "She studies..."
+    ]
+  },
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "SECTION 1 – FIND MY FAMILY",
+      "time": "10 minutes",
+      "timerSeconds": 60,
+      "objective": "Students introduce their family through clues.",
+      "instructions": [
+        "Each student secretly chooses one family member.",
+        "They cannot say the relationship.",
+        "Other students ask questions until they guess."
+      ],
+      "allowedQuestions": [
+        "Is it a man?",
+        "Is it a woman?",
+        "Is this person young?",
+        "Does this person work?",
+        "Does this person live with you?",
+        "Does this person cook?",
+        "Does this person wear glasses?",
+        "Does this person play games?",
+        "Is this person older than you?"
+      ],
+      "speakingRule": "The student answering must answer in complete sentences (e.g., Yes, he is. / No, she isn't.).",
+      "challenge": "Describe without saying Father, Mother, Brother, or Sister.",
+      "extension": "Students ask one follow-up question after guessing (e.g., What does he do?)."
+    },
+    {
+      "sectionNumber": 2,
+      "title": "SECTION 2 – MY FAMILY DETECTIVE",
+      "time": "12 minutes",
+      "objective": "Interview classmates and collect interesting family facts.",
+      "instructions": [
+        "Students must find classmates who match family clues."
+      ],
+      "missionClues": [
+        "one brother",
+        "two sisters",
+        "grandparents living with them",
+        "a baby cousin",
+        "a pet",
+        "a working mother",
+        "someone who loves cooking",
+        "someone who tells funny stories"
+      ],
+      "rules": "Every answer needs another question.",
+      "speakingGoal": "Speak to at least five classmates."
+    },
+    {
+      "sectionNumber": 3,
+      "title": "SECTION 3 – MY FAMILY STAR",
+      "time": "15 minutes",
+      "objective": "Describe one family member in detail.",
+      "instructions": [
+        "Choose one person.",
+        "Speak for one minute."
+      ],
+      "promptCard": [
+        "Who is this person?",
+        "How old is he/she?",
+        "What does he/she do?",
+        "What does he/she like?",
+        "What is he/she good at?",
+        "Why do you love this person?",
+        "What do you do together?"
+      ],
+      "challenge": "Speak for 90 seconds.",
+      "sentenceStarters": ["He is...", "She is...", "She likes...", "He works...", "She always...", "We usually..."]
+    },
+    {
+      "sectionNumber": 4,
+      "title": "SECTION 4 – FAMILY PORTRAIT CHALLENGE",
+      "time": "10 minutes",
+      "objective": "Describe a family picture.",
+      "instructions": [
+        "Students draw quick stick figures of their family or use a real family photo.",
+        "One by one they describe it."
+      ],
+      "speakingChecklist": [
+        "Who is in the picture?",
+        "Where are they?",
+        "What are they doing?",
+        "Who is smiling?",
+        "Who is standing?",
+        "Who is sitting?",
+        "What happened that day?"
+      ],
+      "bonusChallenge": "Other students ask three questions."
+    },
+    {
+      "sectionNumber": 5,
+      "title": "SECTION 5 – FAMILY MATCHMAKER",
+      "time": "8 minutes",
+      "objective": "Guess whose family the clues describe.",
+      "instructions": [
+        "The trainer prepares clue cards. Students guess.",
+        "Then students create their own clue cards for classmates to guess."
+      ],
+      "speakingRule": "Minimum four clues before anyone guesses."
+    },
+    {
+      "sectionNumber": 6,
+      "title": "SECTION 6 – RAPID FIRE",
+      "time": "5 minutes",
+      "instructions": "Quick questions. Every answer must start with 'He is...' or 'She is...'.",
+      "questions": [
+        "Who is the funniest person in your family?",
+        "Who cooks best?",
+        "Who wakes up earliest?",
+        "Who sleeps the most?",
+        "Who talks the most?",
+        "Who is the strictest?",
+        "Who makes you laugh?",
+        "Who is the smartest?",
+        "Who helps you with homework?",
+        "Who watches the most TV?"
+      ]
+    }
+  ],
+  "homeChallenge": {
+    "title": "Family Member Interview",
+    "instructions": "Interview one family member in English asking at least six questions. Next class, introduce that family member to everyone without reading notes."
+  }
+}

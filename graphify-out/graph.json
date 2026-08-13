@@ -1,0 +1,70 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "build_all_classes.py",
+      "file_type": "code",
+      "source_file": "C:\\Users\\midhunkrishnapv\\OneDrive\\Desktop\\Apti_Talent\\FLuenz_class1_to_class8\\build_all_classes.py",
+      "source_location": "L1",
+      "id": "c_users_midhunkrishnapv_onedrive_desktop_apti_talent_fluenz_class1_to_class8_build_all_classes_py",
+      "community": 0,
+      "norm_label": "build_all_classes.py"
+    },
+    {
+      "label": "save_json()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\midhunkrishnapv\\OneDrive\\Desktop\\Apti_Talent\\FLuenz_class1_to_class8\\build_all_classes.py",
+      "source_location": "L4",
+      "id": "build_all_classes_save_json",
+      "community": 0,
+      "norm_label": "save_json()"
+    },
+    {
+      "label": "build_class1.py",
+      "file_type": "code",
+      "source_file": "C:\\Users\\midhunkrishnapv\\OneDrive\\Desktop\\Apti_Talent\\FLuenz_class1_to_class8\\build_class1.py",
+      "source_location": "L1",
+      "id": "c_users_midhunkrishnapv_onedrive_desktop_apti_talent_fluenz_class1_to_class8_build_class1_py",
+      "community": 1,
+      "norm_label": "build_class1.py"
+    },
+    {
+      "label": "save_class_json()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\midhunkrishnapv\\OneDrive\\Desktop\\Apti_Talent\\FLuenz_class1_to_class8\\build_class1.py",
+      "source_location": "L3",
+      "id": "build_class1_save_class_json",
+      "community": 1,
+      "norm_label": "save_class_json()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "C:\\Users\\midhunkrishnapv\\OneDrive\\Desktop\\Apti_Talent\\FLuenz_class1_to_class8\\build_all_classes.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "c_users_midhunkrishnapv_onedrive_desktop_apti_talent_fluenz_class1_to_class8_build_all_classes_py",
+      "_tgt": "build_all_classes_save_json",
+      "source": "c_users_midhunkrishnapv_onedrive_desktop_apti_talent_fluenz_class1_to_class8_build_all_classes_py",
+      "target": "build_all_classes_save_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "C:\\Users\\midhunkrishnapv\\OneDrive\\Desktop\\Apti_Talent\\FLuenz_class1_to_class8\\build_class1.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "c_users_midhunkrishnapv_onedrive_desktop_apti_talent_fluenz_class1_to_class8_build_class1_py",
+      "_tgt": "build_class1_save_class_json",
+      "source": "c_users_midhunkrishnapv_onedrive_desktop_apti_talent_fluenz_class1_to_class8_build_class1_py",
+      "target": "build_class1_save_class_json",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

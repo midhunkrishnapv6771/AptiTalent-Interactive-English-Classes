@@ -1,0 +1,215 @@
+{
+  "className": "CLASS 3 – CLASSROOM DETECTIVES",
+  "theme": "Explore, Describe & Discover Objects Around You",
+  "learningObjectives": [
+    "Identify and name common classroom and household objects",
+    "Describe objects using colour, size, material, and purpose",
+    "Correctly use This, That, These, Those",
+    "Ask and answer questions about objects",
+    "Give clues and follow instructions"
+  ],
+  "targetVocabulary": {
+    "schoolObjects": ["Book", "Notebook", "Pen", "Pencil", "Eraser", "Sharpener", "Ruler", "Marker", "Bag", "Bottle", "Chair", "Table", "Desk", "Computer", "Keyboard", "Mouse", "Screen", "Headphones", "Calculator", "Scissors", "Glue", "Paper"],
+    "describingWords": ["Big", "Small", "Long", "Short", "Heavy", "Light", "New", "Old", "Clean", "Dirty", "Soft", "Hard", "Colourful", "Round", "Square", "Plastic", "Wooden", "Metal"],
+    "actionWords": ["Write", "Read", "Draw", "Open", "Close", "Hold", "Carry", "Cut", "Erase", "Measure", "Drink", "Listen"]
+  },
+  "targetGrammar": {
+    "statements": ["This is...", "That is...", "These are...", "Those are..."],
+    "questions": ["What is this?", "What are these?", "Is that your...?", "Whose book is this?"]
+  },
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "SECTION 1 – OBJECT SPEED CHALLENGE",
+      "time": "10 minutes",
+      "objective": "Build vocabulary quickly while encouraging students to speak in complete sentences.",
+      "instructions": [
+        "The trainer calls out a category.",
+        "Students have 20 seconds to find an object nearby.",
+        "When they return, every student must describe it."
+      ],
+      "categories": [
+        "Something blue",
+        "Something made of plastic",
+        "Something you write with",
+        "Something you read",
+        "Something round",
+        "Something soft",
+        "Something heavy",
+        "Something expensive",
+        "Something you use every day",
+        "Something beginning with \"B\""
+      ],
+      "speakingFormula": [
+        "This is my ______.",
+        "It is ______.",
+        "I use it to ______."
+      ],
+      "example": "This is my notebook. It is blue. I use it to write my homework.",
+      "challenge": "Do not repeat another student's object.",
+      "extensionQuestions": [
+        "Where did you buy it?",
+        "Who gave it to you?",
+        "Why do you like it?",
+        "How often do you use it?"
+      ]
+    },
+    {
+      "sectionNumber": 2,
+      "title": "SECTION 2 – MYSTERY OBJECT DETECTIVE",
+      "time": "15 minutes",
+      "objective": "Ask meaningful questions to identify hidden objects.",
+      "instructions": [
+        "Each student secretly chooses one object near them.",
+        "They cannot show it.",
+        "The class has to guess.",
+        "Students ask only Yes/No questions."
+      ],
+      "suggestedQuestions": [
+        "Is it big?",
+        "Is it small?",
+        "Is it made of plastic?",
+        "Is it made of metal?",
+        "Can you write with it?",
+        "Can you wear it?",
+        "Is it on your table?",
+        "Is it in your bag?",
+        "Is it expensive?",
+        "Is it colourful?",
+        "Can it fit inside your pocket?"
+      ],
+      "speakingRule": "No random guessing. Students must ask at least four questions before guessing.",
+      "exampleDialogue": [
+        { "speaker": "A", "line": "Is it made of plastic?" },
+        { "speaker": "B", "line": "Yes, it is." },
+        { "speaker": "A", "line": "Can you write with it?" },
+        { "speaker": "B", "line": "Yes, you can." },
+        { "speaker": "A", "line": "Is it blue?" },
+        { "speaker": "B", "line": "No, it isn't." },
+        { "speaker": "A", "line": "Is it a pen?" },
+        { "speaker": "B", "line": "Yes!" }
+      ],
+      "challenge": "Describe without using the object's name.",
+      "bonus": {
+        "description": "After guessing, the owner explains",
+        "items": ["Where they got it", "Why they use it", "One interesting story about it"]
+      }
+    },
+    {
+      "sectionNumber": 3,
+      "title": "SECTION 3 – SHOW & SELL",
+      "time": "15 minutes",
+      "objective": "Speak confidently while describing an object.",
+      "note": "Instead of Show and Tell, make it Show and Sell. Students become shopkeepers.",
+      "instructions": [
+        "Choose one object.",
+        "Pretend you are selling it.",
+        "Convince everyone to buy it."
+      ],
+      "promptCard": [
+        "What is it?",
+        "Why is it useful?",
+        "What makes it special?",
+        "Who should buy it?",
+        "How much does it cost?",
+        "Why is it better than others?"
+      ],
+      "example": "This is my water bottle. It is made of steel. It keeps water cold for eight hours. It is strong. Students should buy it because it is healthy for the environment. Today it costs only ₹300!",
+      "speakingGoal": "One-minute sales pitch.",
+      "audienceQuestions": [
+        "Why is it expensive?",
+        "Is it waterproof?",
+        "Can children use it?",
+        "How long have you had it?",
+        "Would you buy it again?"
+      ],
+      "challenge": "Use at least three describing words."
+    },
+    {
+      "sectionNumber": 4,
+      "title": "SECTION 4 – DESK DETECTIVE",
+      "time": "10 minutes",
+      "objective": "Use This, That, These, Those naturally.",
+      "instructions": [
+        "Students look at their study table.",
+        "They describe what they see."
+      ],
+      "speakingFrame": [
+        "This is...",
+        "These are...",
+        "That is...",
+        "Those are..."
+      ],
+      "example": "This is my notebook. These are my pencils. That is my printer. Those are my storybooks.",
+      "pairChallenge": {
+        "note": "Partner asks questions.",
+        "questions": [
+          "Whose pencil is this?",
+          "Are those your books?",
+          "What colour is that bottle?",
+          "Which notebook do you use every day?"
+        ]
+      },
+      "bonus": {
+        "description": "Students describe the difference between",
+        "items": ["This and That", "These and Those"],
+        "note": "using real objects."
+      }
+    },
+    {
+      "sectionNumber": 5,
+      "title": "SECTION 5 – SCAVENGER HUNT RELAY",
+      "time": "10 minutes",
+      "objective": "Think quickly and describe objects clearly.",
+      "instructions": [
+        "Trainer announces missions.",
+        "Students race to find the item.",
+        "They must describe it before earning a point."
+      ],
+      "missions": [
+        "Find something older than you.",
+        "Find something that has words.",
+        "Find something made of paper.",
+        "Find something with numbers.",
+        "Find something you cannot live without for school.",
+        "Find something beginning with \"P.\"",
+        "Find something someone gifted you.",
+        "Find something you have used today."
+      ],
+      "speakingRule": [
+        "Finding the object earns 1 point.",
+        "Describing it earns 2 points.",
+        "Answering one follow-up question earns 3 points."
+      ],
+      "example": "This is my dictionary. It has many words. My uncle gave it to me. I use it every week."
+    },
+    {
+      "sectionNumber": 6,
+      "title": "SECTION 6 – RAPID FIRE",
+      "time": "5 minutes",
+      "instructions": "Quick questions.",
+      "questions": [
+        "What is on your table?",
+        "Which object do you use the most?",
+        "Which object is the oldest?",
+        "Which object is the newest?",
+        "Which object is your favourite?",
+        "Which object would you save in a fire?",
+        "Which object do you lose most often?",
+        "Which object do you want to replace?"
+      ]
+    }
+  ],
+  "homeChallenge": {
+    "title": "My Study Space Tour",
+    "description": "Students record a 2-minute video showing five objects in their study area. For each object they should answer:",
+    "questions": [
+      "What is it?",
+      "Is it this, that, these, or those?",
+      "What is it used for?",
+      "Who bought it?",
+      "Why is it important?",
+      "What would happen if you didn't have it?"
+    ]
+  }
+}

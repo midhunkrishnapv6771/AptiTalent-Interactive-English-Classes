@@ -1,0 +1,162 @@
+{
+  "className": "CLASS 1 – MY WORLD",
+  "theme": "Meeting New Friends",
+  "learningObjectives": [
+    "Introduce themselves",
+    "Ask for basic information",
+    "Introduce another person",
+    "Keep a conversation going using follow-up questions"
+  ],
+  "targetVocabulary": {
+    "usefulVerbs": ["like", "play", "live", "have", "study", "cook", "watch"]
+  },
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "title": "SECTION 1 – SPEED CONNECT (Icebreaker)",
+      "time": "8 minutes",
+      "timerSeconds": 60,
+      "objective": "Students speak to as many classmates as possible.",
+      "instructions": [
+        "Every student has exactly 60 seconds with one partner.",
+        "They must ask at least four questions.",
+        "When the timer ends, everyone changes partners.",
+        "Repeat for four rounds.",
+        "Students keep score: 1 point for every new friend."
+      ],
+      "questionBank": [
+        "What is your name?",
+        "How old are you?",
+        "Where are you from?",
+        "What is your favourite game?",
+        "What is your favourite food?",
+        "Do you have pets?",
+        "What do you like to do after school?",
+        "What is your favourite subject?"
+      ],
+      "speakingRule": "Students cannot repeat the same question twice with the same partner.",
+      "hintCard": {
+        "triggerAnswer": "I like football.",
+        "followUpQuestions": ["Why?", "Who do you play with?", "How often?", "Which team do you support?"]
+      },
+      "exampleConversation": [
+        { "speaker": "A", "line": "Hi! My name is Arjun. What's your name?" },
+        { "speaker": "B", "line": "I'm Sarah. Nice to meet you." },
+        { "speaker": "A", "line": "Nice to meet you too. How old are you?" },
+        { "speaker": "B", "line": "I'm eleven. What about you?" },
+        { "speaker": "A", "line": "I'm twelve. What games do you like?" },
+        { "speaker": "B", "line": "I like Minecraft. Why do you like it?" }
+      ],
+      "challenge": "Can you continue talking for 2 minutes without stopping?"
+    },
+    {
+      "sectionNumber": 2,
+      "title": "SECTION 2 – CLASS DETECTIVE",
+      "time": "12 minutes",
+      "objective": "Collect information from classmates.",
+      "instructions": ["Each student gets a Mission Card."],
+      "missionCardClues": [
+        "likes pizza",
+        "has a younger brother",
+        "wears glasses",
+        "likes cricket",
+        "has visited another state",
+        "woke up before 7 a.m.",
+        "likes drawing",
+        "can swim"
+      ],
+      "rules": "Every answer must include another question.",
+      "speakingBonus": "Ask ONE follow-up question. Get TWO points.",
+      "exampleConversation": [
+        { "speaker": "A", "line": "Do you have a pet?" },
+        { "speaker": "B", "line": "Yes." },
+        { "speaker": "A", "line": "Really? What is its name? How old is it?" }
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "title": "SECTION 3 – GRAB THE MICROPHONE",
+      "time": "15 minutes",
+      "objective": "Speak continuously.",
+      "instructions": ["Each student receives one topic."],
+      "topicExamples": [
+        "My best friend",
+        "My favourite food",
+        "My dream house",
+        "My school",
+        "My family",
+        "My bedroom",
+        "A funny day",
+        "A movie I like"
+      ],
+      "preparationTime": "2 minutes",
+      "speakingTime": "45 seconds",
+      "promptCard": {
+        "prompts": ["Who?", "What?", "Where?", "Why?", "When?", "How?"],
+        "rule": "Students must answer at least four prompts."
+      },
+      "example": "My favourite food is biryani. I eat it every Sunday. My mother cooks it. It smells amazing. I like it because it is spicy.",
+      "challenge": "Speak for one minute without repeating words."
+    },
+    {
+      "sectionNumber": 4,
+      "title": "SECTION 4 – BUILD A BETTER QUESTION",
+      "time": "10 minutes",
+      "objective": "Students receive boring questions. They must improve them.",
+      "examples": [
+        {
+          "original": "What's your name?",
+          "better": [
+            "What does your name mean?",
+            "Who gave you your name?",
+            "Do you like your name?",
+            "If you could change your name, what would it be?"
+          ]
+        },
+        {
+          "original": "Where do you live?",
+          "better": [
+            "What do you like about your place?",
+            "What's the best place near your home?",
+            "Who lives near you?"
+          ]
+        }
+      ],
+      "goal": "Make conversations longer."
+    },
+    {
+      "sectionNumber": 5,
+      "title": "SECTION 5 – INTRODUCE YOUR FRIEND",
+      "time": "10 minutes",
+      "objective": "Each student interviews one partner. Then introduces them.",
+      "exampleBad": "This is Rahul.",
+      "exampleGood": "This is Rahul. He is twelve years old. He likes football. His favourite food is dosa. He has one sister. He wants to become a pilot.",
+      "extraChallenge": "Students may not read notes."
+    },
+    {
+      "sectionNumber": 6,
+      "title": "SECTION 6 – RAPID FIRE",
+      "time": "Last 5 minutes",
+      "objective": "The trainer asks quick questions. Students answer immediately.",
+      "questions": [
+        "What's your favourite colour?",
+        "If you were an animal?",
+        "If you had one million rupees?",
+        "Which superpower?",
+        "Which country?",
+        "Favourite teacher?",
+        "Favourite app?",
+        "Favourite festival?",
+        "Dream job?",
+        "One word to describe yourself?"
+      ]
+    }
+  ],
+  "homeChallenge": {
+    "title": "Self-Introduction Video & Family Interview",
+    "tasks": [
+      "Record a 90-second video introducing yourself without reading.",
+      "Ask five questions to a family member in English."
+    ]
+  }
+}
