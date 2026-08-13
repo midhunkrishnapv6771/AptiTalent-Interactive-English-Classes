@@ -1,0 +1,14 @@
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Node / Dependencies (if any added in future)
+node_modules/
+
+# Local build / cache outputs
+graphify-out/
